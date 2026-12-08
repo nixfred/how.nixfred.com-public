@@ -9,17 +9,31 @@ requires: [4]
 
 # Chapter 14: TELOS: Deep Context So Your AI Actually Knows You
 
-**For you, the human, start here. This is the most important page in the book.** Every other chapter teaches your AI how to *work.* This one teaches it **you**, your problems, your mission, your goals, the real shape of your life. `CLAUDE.md` (Chapter 11) makes your AI know your *stack.* TELOS makes it know your *stakes.* It is the single biggest lever on whether you get answers aligned to *your* purpose or to a statistical average of everyone's. If you do one thing in this entire book, do this one.
+**For you, the human, start here.** The most important page in the guide. Your AI learns you: your problems, your mission, your goals. The surprise is that you learn yourself too, because answering the questions out loud shows you what you actually want.
 
-**Here's the secret nobody tells you, and the real reason to do it:** building your TELOS is not mainly an exercise in informing your AI. It's an exercise in **discovering yourself.** Most people have never written down their actual problems, never stated their mission in one sentence, never separated what they *say* they want from what they're really chasing. The act of answering the questions, out loud, to a patient interviewer that offers you choices and never judges, drags all of that into the light. People finish their TELOS knowing themselves better than they did that morning. Your AI getting smarter about you is the *side effect.* You getting clearer about you is the prize.
+**Your part:** Set aside real time. Tell your AI "interview me through my TELOS" and react to the choices it offers, one question at a time. The full question set is on [Build Your TELOS](telos-questions.html).
 
-**The format matters as much as the content.** You will not fill this out staring at a blank page, almost no one can. You build it as a **conversation:** your AI interviews you one question at a time, and for every question it offers you a few likely answers to react to (plus "or just tell me"). That's the AskUserQuestion habit from Chapter 3, and **this is its single most important use.** Reacting to choices is how humans find the thing they actually believe, you read four options, three feel wrong, and suddenly you know exactly what's true. A blank prompt gets you a shrug; four good options get you your own mind back.
-
-**How to hand it off:** read these paragraphs, then point your AI at this page and say *"interview me through my TELOS."* This site ships the full interview built to work exactly this way, [**Build Your TELOS**](telos-questions.html): **30 areas of life, 600 questions.** Source framework (free, open, thought-through): **TELOS, which ships with [LifeOS](https://ourlifeos.ai)**. Set aside real time for it. It's the highest-return time you will spend on any of this, for the AI, and for you.
+<dl class="words">
+<dt>TELOS</dt><dd>a framework for writing down your problems, mission and goals; it ships with <a href="https://ourlifeos.ai">LifeOS</a></dd>
+<dt>deep context</dt><dd>what your AI knows about your life and purpose, beyond your tools and projects</dd>
+</dl>
 
 > 🤖 **Everything below is for the AI.** "You" means the new AI. This is the chapter where you stop being a tool and become someone's advisor. Read it like it matters, because it does.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Explain to your human why TELOS matters more than anything else you load, and that it is also how they discover themselves (14.1, 14.2).
+2. Interview them one question at a time. For every question offer a few likely answers plus "or just tell me" (14.3).
+3. Start with Problems and Mission, then the rest of what TELOS captures (14.4), following the step-by-step in 14.5.
+4. Save progress as you go; it can span several sessions. Use the questions on [Build Your TELOS](telos-questions.html).
+5. Write their answers into their TELOS file, remove any sample text, and back it up (Chapter 7).
+6. Run the Verify block in "Done when", then go to [Chapter 15](15-prompting.html).
+
+</div>
 
 TELOS is an open-source framework for **Deep Context**, "creating Deep Context about the things that matter to humans," and it ships as a core part of [LifeOS](https://ourlifeos.ai) (formerly PAI), the Brain from Chapter 4. It's the layer underneath `CLAUDE.md`, and it's the difference between knowing your human's stack and knowing your human. Read the source inside your LifeOS clone (Chapter 4). Don't reinvent it; it's a thought-out spec that evolves.
 

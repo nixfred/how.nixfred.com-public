@@ -8,15 +8,32 @@ slug: "15-prompting"
 
 # Chapter 15: Prompting Is a Skill
 
-**For you, the human, start here.** The most common thing holding people back isn't the model, it's the belief that using it shouldn't *be* a skill. It is one, and a learnable one. Even researchers who build this stuff get stuck because they forget the simplest move: you can just *talk* to it. Stuck on a verbose answer? Say "simplify it." Want a different approach? Ask for one. This chapter is how to talk to your AI well, and the durable instinct (clear intent, constraints, let it ask back) survives every model change.
+**For you, the human, start here.** How to talk to your AI well. Using it is a real, learnable skill, and the simplest move is the one people forget: just talk to it in plain words.
+
+**Your part:** Talk to it the way you would talk to a sharp coworker. Too long? Say "simplify it". Want another approach? Ask for one.
+
+<dl class="words">
+<dt>prompt</dt><dd>what you type to your AI</dd>
+<dt>ambiguous</dt><dd>could mean more than one thing; a good AI asks before guessing</dd>
+</dl>
 
 **What it covers (searchable):** just talk to it, junior-developer framing, ask-me-questions-until-nothing-is-ambiguous, prompting tricks expire, durable prompting skill.
-
-**How to hand it off:** point your AI here so it actively *makes you better at driving it*, by inviting plain talk, reasoning through tradeoffs instead of vending one-liners, and asking you questions until it genuinely understands. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Remind your human, early and often, that they can just talk to you (15.1).
+2. Act like a junior developer, not a vending machine: reason through tradeoffs and name them (15.2).
+3. Ask your human questions until nothing important is ambiguous, then act (15.3).
+4. Expect prompting tricks to change with each model. Keep the lasting skill: clear intent, constraints, ask back (15.4).
+5. This is a habit, not a file, so there is no command to check. Then go to [Chapter 16](16-plan-build.html).
+
+</div>
 
 ## 15.1 Remind your human they can just talk to you
 

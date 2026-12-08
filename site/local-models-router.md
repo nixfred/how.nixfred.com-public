@@ -6,15 +6,34 @@ summary: "run an open model on your own machine and route sensitive folders to i
 
 # Your Rules, Your Models: Local LLMs and a Local or Cloud Router
 
-**For you, the human, start here.** Some work should never leave your machine: client records, health details, anything under a confidentiality rule. Other work is simple enough that a free model on your own computer does it fine. This module installs a local model sized to your memory, writes your routing rules down, and wires the simplest router there is: a folder rule. Work in a sensitive folder runs on the local model; everywhere else uses Claude as normal. The killer demo: stop the local model and watch the sensitive folder refuse to work instead of quietly sending your data to the cloud.
+**For you, the human, start here.** Sensitive work that never leaves your computer. Your AI writes your routing rules, installs a local model sized to your machine, and sets the simplest router: work in a sensitive folder runs on the local model, everything else on Claude.
+
+**Your part:** Decide your rules first: what must stay on your machine. Then approve the install.
+
+<dl class="words">
+<dt>local model</dt><dd>an AI model that runs on your own computer</dd>
+<dt>Ollama</dt><dd>a free tool that runs local models</dd>
+<dt>router</dt><dd>the rule that decides which model handles which work</dd>
+<dt>fail closed</dt><dd>if the local model is down, sensitive work stops instead of going to the cloud</dd>
+</dl>
 
 **What it covers (searchable):** Ollama, local LLM, open models, Qwen, Gemma, Apple silicon unified memory, NVIDIA VRAM, model sizing, Claude Code with Ollama, ANTHROPIC_BASE_URL, project settings.json env, ollama launch claude, LM Studio, claude-code-router, LiteLLM, routing rules, fail closed, data terms.
-
-**How to hand it off:** point your AI at this page and say *"help me write my routing rules, then set up a local model for the sensitive work."* The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Write your human's routing rules before touching tools (Rules first, tools second).
+2. Size the model to the machine's memory (Apple silicon unified memory or NVIDIA VRAM).
+3. Install the local model and wire the folder rule with project settings (The recipe).
+4. Make it fail closed for sensitive folders.
+5. Offer choices at each fork (Chapter 3), then walk the worked example.
+
+</div>
 
 ## The wall
 

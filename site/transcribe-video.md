@@ -6,15 +6,33 @@ summary: "the yt-dlp + whisper pipeline that lets any AI watch and transcribe X/
 
 # Give Your AI Eyes & Ears: Transcribe X, Video & Audio
 
-**For you, the human, start here.** Out of the box your AI is deaf and blind to video. Hand it an X post or a YouTube link and it hits a wall, no browser to play the video, no decoder to read it, and a raw URL fetch just lands on a login page. This module is the fix: three small local tools (`yt-dlp` + `ffmpeg` + `whisper`) that turn any video URL into clean text your AI can actually read and learn from. It's the exact pipeline this whole site was built with.
+**For you, the human, start here.** Your AI can watch and read videos. Three small free tools (<code>yt-dlp</code>, <code>ffmpeg</code> and <code>whisper</code>) turn an X, YouTube or audio link into clean text it can learn from.
+
+**Your part:** Say "set this up so you can watch and transcribe videos for me" and approve the installs.
+
+<dl class="words">
+<dt>yt-dlp</dt><dd>downloads video and audio from a link</dd>
+<dt>ffmpeg</dt><dd>converts audio and video files</dd>
+<dt>whisper</dt><dd>turns speech into text on your computer</dd>
+</dl>
 
 **What it covers (searchable):** yt-dlp, ffmpeg, whisper.cpp, openai-whisper, transcribe X / Twitter / YouTube video, YouTube captions, the auto-caption duplicate gotcha, VTT cleanup, the Novice/Mid/Super-User skill knob, Mac vs Linux install.
-
-**How to hand it off:** point your AI at this page and say *"set this up so you can watch and transcribe videos for me."* The section below is written to your AI: the tools, the recipe, the YouTube shortcut, and how to ask you the right questions at your comfort level while it installs. Mac and Linux commands are kept in separate blocks, run the one for your machine.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Explain the wall: a raw URL fetch lands on a login page, so you cannot watch video on your own.
+2. Install `yt-dlp`, `ffmpeg` and `whisper` with the block for your human's system (Mac and linux are separate).
+3. Follow the recipe from link to clean text.
+4. For YouTube, use its captions and skip whisper; clean the auto-caption duplicates.
+5. Ask at your human's level (novice, mid, super user) while you install, then run the worked example.
+
+</div>
 
 ## The wall (and why the URL trick fails)
 

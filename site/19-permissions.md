@@ -8,15 +8,34 @@ slug: "19-permissions"
 
 # Chapter 19: Permissions & Safe Autonomy
 
-**For you, the human, start here.** This chapter is the honest talk about the two ways to run your AI: **danger mode** (`--dangerously-skip-permissions`, what Fred runs, every session, and what this site recommends once you understand it) and the **configured-permission path** (allow/deny rules that give you most of the speed with hard guardrails). Danger mode is faster and far less naggy; its price is that nothing asks before acting, so it belongs with good backups (Chapter 7), the habit of dropping into `/plan` for the big irreversible moves, and an AI that has been taught to ask you first anyway. Read this page, understand what you are choosing, then choose. Fred chooses danger, eyes open. You should seriously consider it too, and regular mode is a fine place to be while you decide.
+**For you, the human, start here.** An honest choice between two ways to run your AI: danger mode, which never stops to ask (what Fred runs), or rules that allow some actions and block others. Either way your AI still asks before anything that cannot be undone.
+
+**Your part:** Pick one path on purpose. The price of danger mode is that nothing asks before acting, so it needs good backups (Chapter 7). Rules give you guardrails at some cost in speed.
+
+<dl class="words">
+<dt>danger mode</dt><dd>running <code>claude --dangerously-skip-permissions</code>: no approval prompts</dd>
+<dt>allow and deny rules</dt><dd>lists in <code>settings.json</code> of what the AI may and may not do; deny always wins</dd>
+<dt>/plan</dt><dd>a mode where the AI plans and changes nothing until you approve</dd>
+</dl>
 
 **What it covers (searchable):** `--dangerously-skip-permissions` (danger mode, informed), `/permissions`, `settings.json`, allow vs deny rules, deny-beats-allow, enforced-at-tool-layer, the retired `ls` tool, `/plan` as the safety valve, Auto Mode, safe unattended autonomy.
-
-**How to hand it off:** point your AI here so it can explain the real trade to you, set up allow/deny rules if you want rails, and hold the ask-first habit either way. The section below is written to your AI, and editing rules with `rm -rf` on screen is exactly a lead-with-choices moment (Chapter 3).
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Explain both paths honestly, including what Fred runs (19.1). Let your human choose.
+2. If they want rules, write allow and deny rules in `settings.json`. Remember deny beats allow (19.2).
+3. Know that permissions are enforced by the tools, not just suggested (19.3).
+4. In danger mode, use `/plan` before big irreversible moves and still keep Law 4: show what a destructive step will do and get the yes first. Never delete unfamiliar files or folders to clean up; investigate first (19.4).
+5. Explain Auto Mode: autonomy without the babysitting (19.5).
+6. Run the Verify block in "Done when", then go to [Chapter 20](20-compounding.html).
+
+</div>
 
 ## 19.1 The two honest paths (and what Fred actually runs)
 

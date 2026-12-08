@@ -8,15 +8,33 @@ slug: "23-swarms"
 
 # Chapter 23: Swarms, Migrations & Agent Teams
 
-**For you, the human, start here.** Past a handful of subagents you reach a different regime: dozens of Claudes working one big job together. This is where the heaviest users live, the people doing whole-codebase migrations as one job, and it's the bridge from "subagents" (Chapter 22) to "Dynamic Workflows" (Chapter 24). The one rule that keeps it from becoming a fast way to break everything: only fan out over work whose correctness a test or a lint can mechanically check. The step-by-step recipes are in Chapter 32; this is the map.
+**For you, the human, start here.** Many AIs on one big job, such as moving a whole codebase to a new library. It works only when every piece of the output can be checked automatically by a test or a lint.
+
+**Your part:** Nothing to install. If your AI proposes a swarm, ask it how each result will be checked.
+
+<dl class="words">
+<dt>swarm</dt><dd>dozens of subagents working one job together</dd>
+<dt>migration</dt><dd>changing a lot of code from one way of doing things to another</dd>
+<dt>lint</dt><dd>an automatic code check</dd>
+</dl>
 
 **What it covers (searchable):** swarms, code migrations, MapReduce / map-reduce over subagents, multi-subagent code review, subagents vs agent teams, the verifiability rule, the heavy power users.
-
-**How to hand it off:** point your AI here so it scales to many agents only when the job's shape (mechanical fan-out, checkable output) actually calls for it. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Use swarms mainly for migrations: mechanical fan-out over many files (23.1).
+2. For big reviews, run several reviewer subagents and combine their findings (23.2).
+3. Know the difference between subagents and agent teams (23.3).
+4. Fan out only when a test or lint can check every result. Say why a job fits or does not.
+5. This is a habit, not a file. Then go to [Chapter 24](24-workflows.html).
+
+</div>
 
 ## 23.1 The big use case: migrations
 

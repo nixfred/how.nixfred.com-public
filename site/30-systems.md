@@ -8,15 +8,32 @@ slug: "30-systems"
 
 # Chapter 30: Repeatable Systems: Briefings, Pipelines & Scheduled Work
 
-**For you, the human, start here.** The final move in turning your AI into a work environment: stop doing your recurring work *ad hoc* and turn it into **systems**, defined, repeatable, often scheduled. A morning briefing waiting before you wake. A content pipeline that runs the same proven path every time. A weekly review that quietly upgrades the whole machine. This is where configuration (Part III) and automation (routines, Chapter 28) compound into something that runs your week, and none of it needs a smarter model.
+**For you, the human, start here.** Your recurring work turned into systems that run the same proven way every time: a morning briefing waiting for you, a content pipeline, a weekly review that improves the whole setup.
+
+**Your part:** Name one chore you repeat. Your AI turns it into a defined system, and you review it weekly.
+
+<dl class="words">
+<dt>workflow</dt><dd>a fixed series of steps your AI runs the same way each time</dd>
+<dt>pipeline</dt><dd>a workflow that turns input into finished output, such as a draft into a post</dd>
+</dl>
 
 **What it covers (searchable):** repeatable systems, workflows, morning briefing, content pipeline, scheduled routines, weekly review, systems-not-sessions.
-
-**How to hand it off:** point your AI here so it converts your recurring chores into one defined, improving system at a time. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Turn one repeated task into a defined workflow (30.1).
+2. Offer a morning briefing (30.2) and, if your human makes content, a content pipeline (30.3).
+3. Schedule the recurring ones (30.4).
+4. Improve the system every week (30.5), then pick the next chore to convert.
+5. This is a habit, not a file. Then go to [Chapter 31](31-everywhere.html).
+
+</div>
 
 ## 30.1 Turn one repeated task into a workflow
 

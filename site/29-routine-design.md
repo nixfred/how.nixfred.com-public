@@ -8,15 +8,34 @@ slug: "29-routine-design"
 
 # Chapter 29: Designing & Deploying Routines
 
-**For you, the human, start here.** Chapter 28 was the *what*; this is *how to build one*. Every routine comes down to three decisions: the **trigger** (what fires it), the **context** (what it needs to know and reach), and **steerability** (how you keep it honest). Walked through with the real example Anthropic shipped, automating their own documentation. The line to remember: whatever context your AI has is the ceiling of how well a routine performs, so provision it like a budget before the run. Chapter 34 takes this to the advanced, do-it-right level.
+**For you, the human, start here.** How to build a routine that works: decide what starts it, what it needs to know, and how you steer or stop it. Whatever your AI can see is the limit of how well the routine performs.
+
+**Your part:** When your AI proposes a routine, check that it names all three: the trigger, the context, and how you stop it.
+
+<dl class="words">
+<dt>trigger</dt><dd>what starts a routine: a schedule, or an event such as a GitHub label</dd>
+<dt>steerability</dt><dd>how you watch, correct or stop a routine</dd>
+<dt>webhook</dt><dd>a message one service sends another when something happens</dd>
+</dl>
 
 **What it covers (searchable):** routine design, trigger / context / steerability, schedule vs event triggers, GitHub events, label-gating, webhooks, context as the ceiling, agent-on-agent review, verify step, watching runs on the web.
-
-**How to hand it off:** point your AI here so it designs routines that fire at the right moment, with everything they need, and a verify step at the end. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Make the three decisions for every routine: trigger, context, steerability (29.1).
+2. Pick the trigger: schedule or event (GitHub events, labels, webhooks) (29.2).
+3. Give it all the context it needs; context is the ceiling (29.3).
+4. Keep it steerable, with a verify step at the end and a reviewer agent where it helps (29.4).
+5. Deploy it and watch its runs on the web (29.5).
+6. This is a habit, not a file. Then go to [Chapter 30](30-systems.html).
+
+</div>
 
 ## 29.1 The three decisions
 

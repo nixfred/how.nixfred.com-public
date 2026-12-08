@@ -9,15 +9,31 @@ slug_note: "Larry can verify this one against his own live toolset."
 
 # Chapter 24: Dynamic Workflows & Ultracode
 
-**For you, the human, start here.** This is the top of the scale ladder. When a task is too big for one session, and too big even for a hand-managed swarm, a Dynamic Workflow lets your AI plan the work, fan out across up to a thousand parallel subagents, check its own findings, and hand you one consolidated answer. It's also one of the few chapters Larry can fact-check against *his own* toolset, because he has this tool right now, so the core claims here are verified, not marketing.
+**For you, the human, start here.** The top of the scale: when a task is too big even for a swarm, your AI writes a plan, fans out across many parallel subagents, checks its own findings, and hands you one answer.
+
+**Your part:** Approve before your AI runs one. A workflow can use a lot of your plan's usage, so it should say why the size is worth it.
+
+<dl class="words">
+<dt>Dynamic Workflow</dt><dd>a scripted plan that runs many subagents and combines their results</dd>
+<dt>ultracode</dt><dd>the effort setting that triggers it, as in <code>/effort ultracode</code></dd>
+</dl>
 
 **What it covers (searchable):** dynamic workflows, ultracode, `/effort ultracode`, "create a workflow", 1000-agent fan-out, plan-as-code-outside-context, refute wave, Auto Mode pairing, when scale justifies cost.
-
-**How to hand it off:** point your AI here so it reaches for a workflow only when a task's *breadth* genuinely exceeds one context, and not to look impressive. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Learn what a Dynamic Workflow is (24.1) and why the plan lives outside your context window (24.2).
+2. Trigger it with `ultracode` or by asking to "create a workflow" (24.3), only after your human says yes.
+3. Use it only when a task's breadth exceeds one context and the scale justifies the cost (24.4). Read the honest caveat (24.5).
+4. This is a habit, not a file. Then go to [Chapter 25](25-tacit.html).
+
+</div>
 
 ## 24.1 What a Dynamic Workflow is
 

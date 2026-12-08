@@ -42,9 +42,11 @@
   document.querySelectorAll('pre').forEach(function(pre){
     var code=pre.querySelector('code');
     var text=(code||pre).textContent; // textContent (not innerText) so it captures the full command even inside a collapsed <details>, and BEFORE the button is added so its 'copy' label never leaks in
-    var btn=document.createElement('button'); btn.className='copy'; btn.textContent='copy';
+    var btn=document.createElement('button'); btn.type='button'; btn.className='copy'; btn.textContent='copy'; btn.setAttribute('aria-label','Copy this code');
     btn.addEventListener('click',function(){
-      navigator.clipboard.writeText(text).then(function(){btn.textContent='copied';setTimeout(function(){btn.textContent='copy';},1200);});
+      var done=function(){btn.textContent='copied';btn.classList.add('ok');setTimeout(function(){btn.textContent='copy';btn.classList.remove('ok');},1400);};
+      var fallback=function(){var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(t);};
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done,fallback);}else{fallback();}
     });
     pre.appendChild(btn);
   });

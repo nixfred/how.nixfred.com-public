@@ -8,15 +8,32 @@ slug: "22-subagents"
 
 # Chapter 22: Subagents & Forked Context
 
-**For you, the human, start here.** This is the leap from "a Claude" to "a team of Claudes." A subagent is a separate Claude with its own context window, optionally its own model, working in parallel and reporting back. It's how a big job (research, tests, a sweeping migration) happens all at once instead of in sequence, and the real reason it works is subtler than "more workers": independent agents that don't share each other's reasoning reach better, less-anchored conclusions. This chapter is the foundation; the advanced recipes are Chapter 32.
+**For you, the human, start here.** One AI becomes a small team. A subagent is a separate Claude with its own memory window that works in parallel and reports back, so big jobs happen at once and you get an independent second opinion.
+
+**Your part:** Nothing to install. You may see your AI start helpers for research, tests or reviews; it should tell you why.
+
+<dl class="words">
+<dt>subagent</dt><dd>a separate Claude your AI starts for one task; it has its own context and reports back</dd>
+<dt>fork</dt><dd>start a subagent from the current session</dd>
+</dl>
 
 **What it covers (searchable):** subagents, forked context, parallel agents, per-agent models, uncorrelated context, planner / code-review / front-end-testing subagents, when to fork.
-
-**How to hand it off:** point your AI here so it reaches for subagents for the right reasons (isolation and independent judgment), not to look busy. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Use subagents when a task benefits from isolation or parallel work (22.1).
+2. Value the real benefit: uncorrelated context gives less anchored judgment (22.2).
+3. Keep the useful ones around: a planner, a code reviewer, a front-end tester (22.3).
+4. Fork only when it helps, never to look busy (22.4).
+5. This is a habit, not a file. Then go to [Chapter 23](23-swarms.html).
+
+</div>
 
 ## 22.1 "Use subagents"
 

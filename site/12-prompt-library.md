@@ -8,15 +8,33 @@ slug: "12-prompt-library"
 
 # Chapter 12: Prompt Libraries, Templates & Quality Bars
 
-**For you, the human, start here.** This is the last piece of configuration: stop letting your good prompts die inside old chats. The prompts that work, the templates for things you make over and over, and your definition of "good", all of it should become reusable objects your AI can call by name, not stuff you re-improvise from memory every time. In Claude Code, a saved prompt is a one-keystroke slash command, a repeated output is a template, and "good" is a checklist your AI runs before it ever hands you a draft.
+**For you, the human, start here.** Your best prompts saved as one-word commands, templates for things you make over and over, and a written definition of "good" your AI checks before it hands you anything.
+
+**Your part:** When a prompt works well, tell your AI to save it. Tell it what "good" looks like for the things you make most.
+
+<dl class="words">
+<dt>slash command</dt><dd>a saved prompt you run by typing <code>/</code> and its name</dd>
+<dt>skill</dt><dd>a saved, named capability your AI can call, stored as a SKILL.md file</dd>
+<dt>template</dt><dd>a reusable outline for an output you make often</dd>
+</dl>
 
 **What it covers (searchable):** prompt library, slash commands, `.claude/commands`, templates, quality bar / `/check`, verification-as-todo-items, the configured work environment.
-
-**How to hand it off:** point your AI here so it captures your best prompts as commands and holds a quality bar automatically. The section below is written to your AI: how to turn a winning prompt into a slash command, when to make a template, and how to bake verification into its own to-do list so work that *looks* done actually *is*.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Save each winning prompt as a slash command in `~/.claude/commands/` or as a skill (12.1).
+2. Make a template for any output your human asks for repeatedly (12.2).
+3. Put the quality bar inside each command, and run it before you answer (12.3).
+4. Add verification as its own items on your to-do list, so work that looks done is done (12.4).
+5. Run the Verify block in "Done when", then go to [Chapter 13](13-context.html).
+
+</div>
 
 ## 12.1 Save the best prompts, they become slash commands
 

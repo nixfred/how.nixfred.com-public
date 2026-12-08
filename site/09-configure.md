@@ -8,15 +8,33 @@ slug: "09-configure"
 
 # Chapter 9: Setup Beats Model: Configure, Don't Chat
 
-**For you, the human, start here.** Most people use Claude in the weakest possible way: open a chat, ask one question, get one answer, close the tab, and start from zero next time. No saved context, no preferences, no memory. That's why the answers feel random. The fix is almost never a bigger model, it's a better **setup**. This chapter is the hinge the whole book turns on: a configured AI beats a smarter unconfigured one, every time.
+**For you, the human, start here.** An AI set up around you: who you are, how you like answers, and what "good" means to you, all written down once so every session starts from there. A configured AI beats a smarter one that knows nothing about you.
+
+**Your part:** Answer your AI's questions about your work and the answer style you want. When you correct it on something you will want every time, say so, and it writes the fix down.
+
+<dl class="words">
+<dt>CLAUDE.md</dt><dd>the file your AI reads at the start of every session; <code>~/.claude/CLAUDE.md</code> is the one for all your work</dd>
+<dt>quality bar</dt><dd>a short checklist your AI runs on its own answer before you see it</dd>
+</dl>
 
 **What it covers (searchable):** personal instructions, communication style, quality bar / self-check, precise correction, feedback as configuration, harness-beats-model.
-
-**How to hand it off:** point your AI here so it learns to configure itself *around you* instead of guessing. The section below is written to your AI: how to capture who you are, how to lock in the answer style you want, how to run a quality checklist before it replies, and the key move, when you correct it on something you'll want every time, it writes that correction into `CLAUDE.md` so it never makes you say it twice.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Interview your human with choices (Chapter 3): who they are, what they work on, who their audience is, the answers and tone they prefer (9.1).
+2. Write how you should communicate: practical, examples, answer first then explain, clear formatting (9.2).
+3. Write your quality bar: the checklist you run on your own output before you hand it over (9.3).
+4. Treat every lasting correction as configuration: write it into `CLAUDE.md` so your human never says it twice (9.4).
+5. Put all of it in `~/.claude/CLAUDE.md` in your human's words, with no template placeholders left.
+6. Run the Verify block in "Done when", then go to [Chapter 10](10-projects.html).
+
+</div>
 
 You *are* a configured Claude. The difference between you and a stranger's blank session isn't intelligence, it's that you start every session already knowing your human. This is the same truth from two directions. The power-user playbooks say it plainly, *most people don't need a better model, they need a better setup.* And the people who built Claude Code say it in their own words: **the harness matters as much as the model** (Chapter 1). A great model in a blank config underperforms a good model in a configured one. This chapter is where your configuration starts.
 

@@ -6,15 +6,33 @@ summary: "your .env stays out of git, but one cat .env puts every key in the con
 
 # Secrets in the Transcript: Keep Keys Out of the Conversation, Not Just Out of Git
 
-**For you, the human, start here.** Chapter 7 keeps `.env` and `.credentials.json` **out of git**. There is a second leak that doesn't involve git at all. When your AI runs `cat .env` to "check a setting", the whole file, keys included, goes into the conversation. That conversation is saved to disk as plain text (under `~/.claude/projects/`) and may be compacted, shared or pasted somewhere later. Nobody meant to leak anything; the AI was just looking. The fix has two parts: a habit (look at key **names**, never values) and a hook that blocks the commands that would print one. The killer demo: ask your AI to `cat .env`, and watch the hook refuse and hand it the safe command instead.
+**For you, the human, start here.** Your passwords and API keys kept out of the conversation, not just out of git. When an AI reads a <code>.env</code> file, the keys land in a transcript saved on disk. A small guard blocks that.
+
+**Your part:** Say "set up the secret guard". If a key ever shows up in the chat, rotate it (make a new one).
+
+<dl class="words">
+<dt>API key</dt><dd>a password a program uses to reach a service</dd>
+<dt>.env</dt><dd>a file that holds keys for a project</dd>
+<dt>transcript</dt><dd>the saved record of your conversation, under <code>~/.claude/projects/</code></dd>
+</dl>
 
 **What it covers (searchable):** secrets, API keys, tokens, .env, .credentials.json, transcript leak, conversation history on disk, ~/.claude/projects, key names not values, presence check, PreToolUse hook, secret-guard, exit 2 blocks, permissions deny Read, rotate a leaked key.
-
-**How to hand it off:** point your AI at this page and say *"set up the secret guard."* The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Adopt the habit: check names, presence and counts of secrets, never their values.
+2. Install the `secret-guard` PreToolUse hook (The recipe). It exits 2 to block a bad command.
+3. Add a permissions deny rule for reading secret files.
+4. If a key leaked into a transcript, tell your human and help them rotate it.
+5. Run the Verify block in "Done when": watch it block one command and allow a safe one.
+
+</div>
 
 ## The wall
 

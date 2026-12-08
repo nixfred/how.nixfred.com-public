@@ -9,15 +9,35 @@ requires: [7]
 
 # Chapter 8: Disaster Recovery & Continuity
 
-**For you, the human, start here.** This is the chapter that decides whether you *have* an AI or just a story about one. A clever setup that dies with its laptop was never really yours. Two ideas prevent that: **continuity** (your AI is committed to git constantly, so "current" is never more than minutes old) and **disaster recovery** (rebuild the entire thing on a brand-new machine in one shot). The punchline you must not skip: a backup you've never *restored* is a hypothesis, not a safety net, so test it.
+**For you, the human, start here.** Proof that you can get your AI back if the machine dies. Your AI is saved to git constantly, and you practice a restore once so you know it works.
+
+**Your part:** Run the restore drill once with your AI, on a spare machine or a throwaway folder. A backup you have never restored is only a hope.
+
+<dl class="words">
+<dt>continuity</dt><dd>your AI is saved so often that the latest copy is minutes old</dd>
+<dt>disaster recovery</dt><dd>rebuilding the whole thing on a new machine</dd>
+<dt>restore drill</dt><dd>a practice run of the rebuild, to prove the backup works</dd>
+</dl>
 
 **What it covers (searchable):** continuity vs backup vs disaster recovery, the `*_forever` pattern, SessionEnd hook, nixnet, clone-to-restore, testing a restore on a throwaway VM, immortality.
-
-**How to hand it off:** point your AI here to set up its own continuity and recovery. The section below is written to your AI, why continuity is what keeps its identity one unbroken line (not death-and-replacement), how recovery is just cloning the forever repo back onto fresh hardware, and why it should actually run the restore on a spare box before trusting it.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Explain the difference between continuity, backup and disaster recovery to your human (8.1).
+2. Confirm the `*_forever` repo is current (8.2).
+3. Keep a current package list (a `Brewfile` on the Mac, a package list on linux) where the forever repo carries it.
+4. Include the LifeOS USER repo in the restore plan if your human has one.
+5. Plan the restore: clone the forever repo back onto fresh hardware (8.3).
+6. Run the drill once with your human on a throwaway machine or folder, and record the result in a commit (8.4).
+7. Run the Verify block in "Done when", then go to [Chapter 9](09-configure.html).
+
+</div>
 
 This is the chapter that decides whether your human has an AI or just a story about one. The difference between a setup that's clever and a setup that's *theirs forever* is whether you survive the machine you live on. Two ideas do that work: **continuity** (always current) and **disaster recovery** (rebuild from zero).
 

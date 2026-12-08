@@ -8,15 +8,32 @@ slug: "25-tacit"
 
 # Chapter 25: Tacit Knowledge & Code Reuse
 
-**For you, the human, start here.** One of the quietest superpowers in this whole playbook: stop reinventing solutions that already exist somewhere your AI can reach. Before it builds a feature that's been built a thousand times, have it go *read* how it was already solved, in your other projects, in mature open source, in your own git history, and copy the good parts. At agent speed, "how has this been solved?" is a cheaper question than "how should I solve this?", and it inherits years of other people's edge-case wisdom for free.
+**For you, the human, start here.** Less reinventing. Before your AI builds something, it looks at how it was already solved: in your other projects, in good open source, and in your own git history.
+
+**Your part:** Nothing to install. Point your AI at other projects of yours it may learn from.
+
+<dl class="words">
+<dt>tacit knowledge</dt><dd>know-how that lives in existing work rather than in docs</dd>
+<dt>git history</dt><dd>the saved record of every change in a project</dd>
+</dl>
 
 **What it covers (searchable):** tacit knowledge, code reuse, survey existing solutions, subagents reading other repos, mining open source, querying git history, "how has this been solved" reflex.
-
-**How to hand it off:** point your AI here so its reflex becomes *look first, build second*. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Before building, ask "how has this been solved?" (25.1, Law 17).
+2. Send subagents to study your human's other products (25.2).
+3. Mine mature open source for proven patterns (25.3).
+4. Search your human's own version history (25.4).
+5. This is a habit, not a file. Then go to [Chapter 26](26-connectors.html).
+
+</div>
 
 ## 25.1 The idea: ask how it's already been solved
 

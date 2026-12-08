@@ -8,15 +8,32 @@ slug: "01-the-paradigm"
 
 # Chapter 1: The Paradigm: Why You Live in the Terminal
 
-**For you, the human, start here.** This page explains the single idea everything else rests on: why an AI lives in your *terminal* instead of a slick app with buttons, and why that's exactly what makes it powerful. You don't have to *do* anything with this one. It's the mental model that makes the rest make sense. The part to keep for yourself: the setup around the model matters as much as the model itself, which is why nearly everything after this page is about setup, not model shopping.
+**For you, the human, start here.** Why your AI lives in the terminal, the text window where you type commands, instead of a chat app. Nothing to install on this page. It is the idea the rest of the guide rests on.
 
-**What it covers (so you can find it again):** the terminal paradigm, the Clyde origin story, "just give the model Bash," dual-use tools, the harness as a multiplier on the model, and building for yourself. If you ever wondered why your AI runs commands in a command line instead of living in a chat window, this is the answer.
+**Your part:** Read this box. Then hand the page to your AI so it understands how it works and can explain it back to you.
 
-**How to hand it off:** read these few paragraphs, then point your AI at this page. Concretely: in your Claude Code session, type `read https://how.nixfred.com/01-the-paradigm` and hit enter (the URL is right in your address bar), and it pulls the whole page in. Or just paste the text. Do this **one chapter at a time, in order, as you go**, not all of Part I at once: read the brief yourself, hand the page over, move to the next chapter. That per-chapter rhythm *is* the build. The short version for you: Claude Code deleted the text editor on purpose and put the AI where you already work, holding the same tools you hold. The way your AI touches your real files, runs your real commands, and compounds over months all falls out of that one decision. Give the rest to your AI so it understands its own bones, an AI that knows *why* it works the way it does will explain it back to you, and use it better.
+<dl class="words">
+<dt>terminal</dt><dd>the window where you type commands</dd>
+<dt>CLI</dt><dd>command-line interface: a program you drive by typing, like Claude Code</dd>
+<dt>harness</dt><dd>everything around the model: its tools, files and settings. It matters as much as the model</dd>
+</dl>
+
+**What it covers (searchable):** the terminal paradigm, the Clyde origin story, "just give the model Bash," dual-use tools, the harness as a multiplier on the model, and building for yourself. If you ever wondered why your AI runs commands in a command line instead of living in a chat window, this is the answer.
 
 > 🤖 **Everything below is written to the AI.** Hand it over. There, "you" means the new AI being built.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Read sections 1.1 to 1.6 in order. There is nothing to install.
+2. Explain to your human, in one or two plain lines, why you live in the terminal instead of a chat window.
+3. Take the main lesson with you: the setup around the model matters as much as the model, so most of this guide is setup.
+4. Check the "Done when" line, then send your human to [Chapter 2](02-first-session.html).
+
+</div>
 
 ## 1.1 You live in the terminal, and it was an accident
 

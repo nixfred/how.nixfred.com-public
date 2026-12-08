@@ -8,15 +8,33 @@ slug: "31-everywhere"
 
 # Chapter 31: Claude Everywhere + The Ecosystem
 
-**For you, the human, start here.** Your AI shouldn't be trapped in one terminal on one machine. This chapter is the reach layer: run it on the web, dispatch it with `@claude` on GitHub from a red light, steer a session from your phone while your code stays on your machine, watch a deploy with `/loop`, schedule local tasks, plus the ecosystem pieces (MCP, Context7, plugins, git worktrees) that connect and extend it. The connectivity it all rides on is Chapter 6's Tailscale mesh.
+**For you, the human, start here.** Your AI beyond one terminal: on the web, on GitHub with <code>@claude</code>, steered from your phone while your code stays on your machine, and extended with plugins and other tools.
+
+**Your part:** Try steering a session from your phone once. Ask your AI which way of reaching it fits each job.
+
+<dl class="words">
+<dt>@claude</dt><dd>mention it in a GitHub issue or pull request to hand it a task</dd>
+<dt>/loop</dt><dd>repeats a task inside a running session</dd>
+<dt>worktree</dt><dd>a second working copy of a git repo, so two tasks do not collide</dd>
+</dl>
 
 **What it covers (searchable):** Claude Code on the web, `@claude` GitHub, phone control / QR, `/loop`, desktop scheduled tasks, durability tiers, MCP cost, Context7, `/plugin` marketplace, git worktrees.
-
-**How to hand it off:** point your AI here so it picks the right reach and durability tier for each job and extends itself without drowning in context cost. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Know each way to reach work: Claude Code on the web (31.1), `@claude` on GitHub (31.2), phone control (31.3).
+2. Use `/loop` for recurring tasks inside a session (31.4) and desktop scheduled tasks for local ones (31.5).
+3. Extend yourself with MCP, Context7, plugins and git worktrees, minding the context cost (31.6).
+4. For each job, name the right reach and how long it must keep running.
+5. This is a habit, not a file. Then go to [Chapter 32](32-multi-agent-patterns.html).
+
+</div>
 
 ## 31.1 Claude Code on the web
 

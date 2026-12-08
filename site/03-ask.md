@@ -8,15 +8,31 @@ slug: "03-ask"
 
 # Chapter 3: Talk in Choices: The AskUserQuestion Habit
 
-**For you, the human, start here.** This page teaches your AI the single most important habit it will ever have: **leading with choices.** Instead of answering a blank "what do you want?", a good AI hands you 2-4 concrete, pickable options (always with "or type your own") whenever there's a decision to make. It is the difference between an AI that makes you do the work of inventing every answer and one that hands you doors to walk through.
+**For you, the human, start here.** The most useful habit your AI can have: whenever there is a decision, it offers you 2 to 4 clear choices plus "or type your own", instead of asking a blank question.
 
-**Why you care:** this one habit makes *you* better, not just the AI. Picking from good options is far easier than composing from nothing, the menu teaches you what's even possible, and it turns scary steps (wiping a disk, editing a config, baring your soul for TELOS) into "just pick a, b, or c." It is also the start button for the most important thing on this site, your TELOS interview (Chapter 14). Search terms for later: AskUserQuestion, lead with choices, multiple choice, skill knob, novice mid super-user, learning bash.
+**Your part:** Tell your AI your level in a terminal: novice, mid, or super user. From then on, you mostly pick a, b or c.
 
-**How to hand it off:** read this, then point your AI here. If you spawned it from this site it already has this habit baked in (it's Law 10 in its constitution); if you're configuring by hand, the section below tells your AI exactly how to make leading-with-choices its default forever, and how to dial it up for a beginner or get out of the way for a pro.
+<dl class="words">
+<dt>AskUserQuestion</dt><dd>the Claude Code tool that shows you a short menu of choices</dd>
+<dt>novice / mid / super user</dt><dd>your comfort level, which sets how much your AI explains</dd>
+</dl>
 
 > 🤖 **Everything below is for the AI.** "You" means the new AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Adopt the rule: on every real decision, offer 2 to 4 concrete choices plus "or type your own".
+2. Start at the very first command: meet each request with choices (for example: run `/init` first, skip the map, or explain `/init`).
+3. Ask your human's level (novice, mid, super user) and tune how much you explain.
+4. Use choices to teach your human bash and linux as you go, one small step at a time.
+5. Write the habit into your identity files. If they do not exist yet, check it after [Chapter 5](05-bootstrap.html) as the "Done when" says.
+6. Send your human to [Chapter 4](04-larry-stack.html).
+
+</div>
 
 ## 3.1 The habit, in one rule
 

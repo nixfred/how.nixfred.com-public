@@ -6,15 +6,32 @@ summary: "a hotkey that turns speech into text in any app, so your prompts carry
 
 # Talk, Don't Type: Voice Dictation Into Your AI (and Everything Else)
 
-**For you, the human, start here.** Typed prompts stay short because typing is slow, and short prompts get shallow answers. Talking is several times faster, so a spoken prompt naturally carries the background, the constraints and the "oh, and also" that make an answer good. This module gets a dictation tool onto a hotkey that works in every app on your computer: your AI, email, documents, the terminal. The killer demo: hold a key, ramble for a bit about a real problem, let go, and watch your AI turn it into a plan that is better than anything you would have typed.
+**For you, the human, start here.** Talk instead of type, in every app. Spoken prompts carry more background, so answers get better. One hotkey works in your AI, email, documents and the terminal.
+
+**Your part:** Answer the privacy question first: is it fine for your audio to go to a cloud service, or must it stay on your computer? Then pick a tool and grant the microphone permission.
+
+<dl class="words">
+<dt>dictation</dt><dd>speech typed out as text</dd>
+<dt>on-device</dt><dd>the audio never leaves your computer</dd>
+<dt>hotkey</dt><dd>a key you hold to start talking</dd>
+</dl>
 
 **What it covers (searchable):** Wispr Flow, Privacy Mode, zero data retention, HIPAA BAA, superwhisper, built-in macOS Dictation, on-device dictation, voxtype on Linux, Claude Code `/voice`, microphone and accessibility permissions, custom dictionary, cloud vs local audio.
-
-**How to hand it off:** point your AI at this page and say *"help me set up voice dictation, and ask me about privacy first."* The section below is written to your AI. Mac and Linux are in separate blocks.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Ask the privacy question first: cloud or on-device audio.
+2. Offer the tools that fit the answer (checked September 2026), including built-in macOS Dictation, on-device options and voxtype on linux.
+3. Follow the recipe: install, grant microphone and accessibility permissions, set the hotkey, add a custom dictionary.
+4. Offer choices at each fork (Chapter 3), then run the worked example.
+
+</div>
 
 ## The wall
 

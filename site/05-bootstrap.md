@@ -9,15 +9,35 @@ requires: [4]
 
 # Chapter 5: The One-Command Bootstrap
 
-**For you, the human, start here, this is the chapter you actually act on.** Chapter 4 laid out the stack and the order; this one builds it for you with a single command. Two paths: paste one prompt into a fresh Claude Code session and let it install itself (the most fitting way), or run a plain shell script. Either way it's guided, conservative, and never overwrites anything you've already built.
+**For you, the human, start here.** Your AI gets its skeleton in one go: the laws it lives by, its memory hooks, its first backup commit, and its name. Two ways: paste one prompt and let Claude Code set itself up, or run one script. Either way it asks before each step and never overwrites what you already built.
+
+**Your part:** Pick a path (the prompt is the usual one), approve each step, and choose your AI's name. Naming it is your call.
+
+<dl class="words">
+<dt>bootstrap</dt><dd>the first setup that lays the basic files down</dd>
+<dt>install.sh</dt><dd>the plain shell script version of the setup, linked from the home page</dd>
+<dt>constitution</dt><dd>your AI's written laws, loaded at the start of every turn</dd>
+<dt>hook</dt><dd>a small script Claude Code runs automatically at set moments, like the end of a session</dd>
+</dl>
 
 **What it covers (searchable):** install.md runbook, install.sh, `curl | bash`, consent-before-each-step, **naming your AI** (the moment it becomes someone, and how PAI wires the name into its identity), never-overwrite `~/.claude`, what "installed" really means (seeded, not finished), re-running and second machines.
-
-**How to hand it off:** the fastest start is to open a brand-new, vanilla Claude Code session and paste the prompt in 5.1, that makes the AI build itself while you watch and approve each step. The section below is written to that AI (and to the one you're growing): it's what the installer does, the safety rails it honors, and what you both do the moment the tools are on disk. Read the [`install.sh`](index.html#for-builders) source first if you like, it's short and on this same domain.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person who just kicked this off.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Pick the path with your human: Path A (5.1, you build yourself from the runbook) or Path B (5.2, the scripted installer).
+2. Ask before each step. Never overwrite anything that already exists in `~/.claude`.
+3. Ask your human to name you (5.3). Wire the name into your identity files so no `{{LARRY_NAME}}` placeholder remains.
+4. Check the claude launcher function is in place: in a new terminal, `type claude` prints the launcher function (zsh: `whence -f claude`), which loads the constitution every turn. Check the three seed hooks are in `settings.json` (5.4).
+5. Make the first commit of `~/.claude` with the login token ignored.
+6. Run every line of the Verify block in "Done when". Then go to [Chapter 6](06-tailscale.html).
+
+</div>
 
 Chapter 4 gave the stack and the order. This chapter does it. Two paths: a scripted installer, and, more in the spirit of this whole book, a fresh Claude Code pointed at a runbook, installing itself.
 

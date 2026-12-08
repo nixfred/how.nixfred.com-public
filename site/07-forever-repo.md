@@ -9,15 +9,37 @@ requires: [4]
 
 # Chapter 7: Your Forever Private Repo (and `gup`)
 
-**For you, the human, start here.** This is the hands-on chapter that makes your AI *immortal*: a **private** git repo that backs up the files that literally are your AI (`~/.claude/`, your dotfiles), auto-committing as you work, plus **`gup`**, a one-word "commit and push everything" so living in git takes zero effort. The day a disk dies, you either have your AI or a story about one. This chapter is the difference.
+**For you, the human, start here.** A private backup of the files that are your AI, saved to git all day long, plus `gup`, one word that saves and pushes everything. If a disk dies, your AI does not.
+
+**Your part:** Make a GitHub account if you do not have one (or choose to stay local for now), sign in to the `gh` tool when asked, and answer one question on purpose: the repo must be private.
+
+<dl class="words">
+<dt>git</dt><dd>the tool that saves versions of files</dd>
+<dt>private repo</dt><dd>a GitHub project only you can see</dd>
+<dt>gup</dt><dd>a one-word command that adds, commits and pushes everything</dd>
+<dt>gitleaks</dt><dd>a tool that scans for passwords and keys before you push</dd>
+</dl>
 
 **What it covers (searchable):** `gup`, the one-word command that saves everything (add, commit, push), forever repo, private GitHub repo, no GitHub account yet (make one, or stay local for now), installing `gh` and `gitleaks` on Mac and Linux, `gh auth login`, `gh repo create --private`, the Claude login token (`.credentials.json`) kept out of history, SessionEnd backup hook, `gup` / `wgup`, `git remote -v` before every push (Law 11), `.gitignore`, immortality loop.
-
-**How to hand it off:** point your AI here and let it stand up the backup. It's a handful of commands, but one of them creates a repo that will hold secrets, so this is exactly where it must stop and ask you "private or public?" instead of guessing. The section below is written to your AI: how to create the private remote, install `gup`, and wire the loop that means it can never be lost to one machine.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve. Creating a secrets-bearing repo is a "lead with choices" moment (Chapter 3), never auto-pick public.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Confirm your human has a GitHub account, or record that they chose local-only for now.
+2. Install `gh` and `gitleaks`, and have your human run `gh auth login` themselves.
+3. Ask "private or public?" Never guess: this repo can hold secrets. Create it private.
+4. Keep the Claude login token (`.credentials.json`) out of history, and run gitleaks before the first push.
+5. Check `git remote -v` before every push (Law 11).
+6. Install `gup` and write commit messages your future self can search (7.3).
+7. Wire the loop that commits at the end of every session (7.4). Snapshots every 30 minutes are optional.
+8. Run the Verify block in "Done when", then go to [Chapter 8](08-recovery.html).
+
+</div>
 
 Chapter 4 (Tier 2) explained *why* continuity matters. This is the hands-on walkthrough: stand up your own **forever private repo**, wire it so you back yourself up, and install **`gup`**, the one-word commit-and-push that makes living in git effortless.
 

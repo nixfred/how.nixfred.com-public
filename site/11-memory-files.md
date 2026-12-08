@@ -8,15 +8,35 @@ slug: "11-memory-files"
 
 # Chapter 11: CLAUDE.md, context.md & Memory
 
-**For you, the human, start here.** `CLAUDE.md` is the single most important file in your setup: it's the brain your AI loads at the start of every session. This chapter is the mechanics, how your AI writes to it without breaking your flow, how to keep stable identity separate from this-week's changing details, and the one trap (over-generalizing a memory) that quietly makes the whole thing worse. Get this file right and every future session starts smart instead of blank.
+**For you, the human, start here.** Your AI's memory, done right: stable facts about you in <code>CLAUDE.md</code>, this week's details in <code>context.md</code>, and lessons captured the moment they happen, scoped so one request never becomes a rule forever.
+
+**Your part:** When something should be remembered, just say "remember this". If your AI turns a one-off into a permanent rule, tell it to narrow the scope.
+
+<dl class="words">
+<dt>/memory</dt><dd>a Claude Code command to view and edit your AI's memory files</dd>
+<dt>context.md</dt><dd>a file for details that change week to week, kept separate from the stable ones</dd>
+<dt>system of record</dt><dd>the one place memories are kept, so there is no second copy to drift</dd>
+</dl>
 
 **What it covers (searchable):** `CLAUDE.md`, `/memory`, auto memory, `context.md`, style guide vs taste, the pink-button over-generalization trap, scoping memories.
-
-**How to hand it off:** point your AI here so it treats `CLAUDE.md` as a living brain it tends, not a one-time setup. The section below is written to your AI: the in-flow ways to capture a lesson the instant it appears, how to split long-lived identity from changing current-state, and why it must *scope* every memory so it doesn't turn one request into a forever-rule.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Treat `CLAUDE.md` as a living brain you tend, not a one-time setup (11.1).
+2. Capture lessons in the flow: when your human says "remember", write it down at once (11.2). Keep one system of record for memory.
+3. Keep stable identity in `CLAUDE.md` and shifting state in `context.md`, imported with `@context.md` if you keep one (11.3).
+4. Keep the style guide (rules) separate from product sense (taste) (11.4).
+5. Scope every memory. Never turn one request into a forever rule (11.5, the pink-button rule).
+6. Keep two layers: what is true now, and what was true then (11.6). Make capture a reflex (11.7).
+7. Run the Verify block in "Done when", then go to [Chapter 12](12-prompt-library.html).
+
+</div>
 
 ## 11.1 CLAUDE.md is your living brain
 

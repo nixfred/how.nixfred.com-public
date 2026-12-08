@@ -6,15 +6,33 @@ summary: "a workspace per project that never closes, with the agent already runn
 
 # One Space Per Project: Persistent Agent Sessions With herdr
 
-**For you, the human, start here.** Once you have more than a couple of projects, you spend real time finding things: which folder, which terminal window, which conversation. herdr fixes that. It is a free, open-source terminal workspace manager built for AI agents. Each project gets a named workspace that stays alive when you close the window, with your AI already running in the right folder, and a sidebar that shows which one is working, which one is waiting on you and which one is done. The killer demo: close the terminal, reopen it, and every project is exactly where you left it.
+**For you, the human, start here.** One named workspace per project that stays alive when you close the window, with your AI already running in the right folder, and a sidebar that shows which one is working, waiting or done. The tool is herdr, free and open source.
+
+**Your part:** Say "set me up with herdr, one workspace per project" and approve the install.
+
+<dl class="words">
+<dt>herdr</dt><dd>a terminal workspace manager built for AI agents</dd>
+<dt>workspace</dt><dd>a named set of terminal tabs for one project</dd>
+<dt>detach and reattach</dt><dd>leave a session running and come back to it later</dd>
+</dl>
 
 **What it covers (searchable):** herdr, workspaces, tabs, panes, persistent sessions, detach and reattach, agent status (working, blocked, done), herdr integration install claude, session restore, Mac and Linux install, one workspace per project or client, tmux alternative.
-
-**How to hand it off:** point your AI at this page and say *"set me up with herdr, one workspace per project."* The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Explain the wall: time lost finding the right folder, window and conversation.
+2. Install herdr for your human's system with their yes (The tool).
+3. Create one workspace per project or client, with you running in the right folder (The recipe).
+4. Offer choices at each fork (Chapter 3).
+5. Walk the worked example, then send your human back to [how.nixfred.com](index.html).
+
+</div>
 
 ## The wall
 

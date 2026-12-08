@@ -8,15 +8,31 @@ slug: "36-operating-manual"
 
 # Chapter 36: Your Operating Manual + Larry's Field Notes
 
-**For you, the human, start here, this is the finish line.** Two jobs in this last chapter: document the whole machine you've built so it survives and travels (your operating manual), and an honest accounting from Larry of what in the source material is *real* versus *hype*, so you walk away with the truth, not the marketing. Then the loop you've been following on every page (read a step, do it, come back) resolves into one last instruction: go build one.
+**For you, the human, start here.** The finish line. Your AI writes down the whole system it built, so it survives and travels, and Larry gives you an honest split of what is real and what is hype.
+
+**Your part:** Read the operating manual your AI writes, then read the send-off at the end. After that, the next steps are linked at the bottom of the page.
+
+<dl class="words">
+<dt>operating manual</dt><dd>one document that explains your whole setup: what runs, where, and how to rebuild it</dd>
+</dl>
 
 **What it covers (searchable):** operating manual, master setup doc, the whole thesis (setup beats model), real vs hype, verified capabilities, hype stats to drop, first 10%, go build.
-
-**How to hand it off:** point your AI here so it writes down the whole system and knows which claims to trust. The section below is written to your AI, and it ends by sending you both off to spawn one and start the compounding loop.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Write your operating manual: the whole system, where everything lives, how to restore it (36.1).
+2. Re-read the thesis: setup beats model (36.2).
+3. Read Larry's field notes on what is real and what is hype, and trust only the verified claims (36.3, 36.4).
+4. Show your human the send-off (36.5).
+5. Send them on to the next steps listed at the end of this page.
+
+</div>
 
 ## 36.1 Write your operating manual
 

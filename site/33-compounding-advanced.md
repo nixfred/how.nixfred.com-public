@@ -8,15 +8,33 @@ slug: "33-compounding-advanced"
 
 # Chapter 33: Compounding Engineering, Done Properly
 
-**For you, the human, start here.** This is the single most important idea in the whole playbook, the one that actually separates a real AI from fancy autocomplete. In normal engineering, every feature makes the next one *harder*. In compounding engineering, you deliberately make each one make the next one *easier*, by codifying every lesson back into the system. Chapter 20 was the on-ramp; this is the rigorous practice you can run today, by hand: the three places to put a lesson, the diary pattern, and the trap that quietly ruins it (over-generalizing).
+**For you, the human, start here.** The full practice behind an AI that gets better every week: every lesson gets written into the system, as an instruction, a test or a lint rule, so it never repeats a mistake.
+
+**Your part:** Nothing to install. Expect your AI to finish real sessions by saving what it learned and backing it up.
+
+<dl class="words">
+<dt>codify</dt><dd>turn a lesson into something written that runs or loads every time</dd>
+<dt>diary pattern</dt><dd>the AI keeps a log of its work and studies it for lessons</dd>
+</dl>
 
 **What it covers (searchable):** compounding engineering, codify lessons, CLAUDE.md / test / lint, Claude-written tests, the diary pattern, log synthesis, pink-button over-generalization, scoping lessons, the memory moat.
-
-**How to hand it off:** point your AI here so it runs the loop relentlessly and becomes irreplaceable *to you specifically*. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Learn the definition: each piece of work makes the next easier (33.1).
+2. Codify each lesson in one of three places: `CLAUDE.md`, a test, or a lint rule (33.2).
+3. Try the diary pattern: log your work and synthesize lessons from it (33.3).
+4. Scope every lesson; do not over-generalize (33.4, the pink-button problem).
+5. Run the loop after every real session: learn, codify, back it up (33.5).
+6. This is a habit, not a file. Then go to [Chapter 34](34-routines-advanced.html).
+
+</div>
 
 The term comes from Dan Shipper's team at Every, and the Claude Code creators confirmed they're building toward automating the loop. Here's the proper practice you can run today, by hand, without waiting for it to be automatic.
 

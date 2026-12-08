@@ -6,15 +6,34 @@ summary: "a one-screen note your AI writes before every stop and a hook loads at
 
 # Pick Up Where You Left Off: The Handoff Note
 
-**For you, the human, start here.** Your AI's memory (Chapter 11) knows **who you are and what is true**. It does not know **where you were in the middle of something**. Run `/clear`, let a compaction happen, or come back tomorrow, and the AI either starts over or guesses. The worst guess is the wrong *kind* of work: you were only talking an idea through, and the fresh session starts building it. The fix is a short note the AI writes before every stop, called a **handoff**, which a hook loads at the start of the next session. One line in it matters more than the rest: **MODE**, which says whether you were discussing or building. The killer demo: `/clear` in the middle of a task, and the fresh session tells you what you were doing and what comes next before it touches anything.
+**For you, the human, start here.** A fresh session that picks up exactly where you left off. Before you clear or stop, your AI writes a short note saying what you were doing, what kind of work it was, and what comes next.
+
+**Your part:** Say "set up handoffs for this project". After that, run <code>/handoff</code> before you clear or stop for the day.
+
+<dl class="words">
+<dt>handoff note</dt><dd>a short file (HANDOFF.md) with where you are and what is next</dd>
+<dt>MODE</dt><dd>the line that says what kind of work it was: discuss, decide, build, debug or research</dd>
+<dt>SessionStart hook</dt><dd>a script that runs when a session opens; here it reads the note</dd>
+</dl>
 
 **What it covers (searchable):** handoff, HANDOFF.md, resume point, pick up where you left off, MODE line (discuss, decide, build, debug, research), /handoff slash command, SessionStart hook, after /clear, after compaction, stale handoff warning, append-only handoff history, memory vs handoff.
-
-**How to hand it off:** point your AI at this page and say *"set up handoffs for this project."* The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Understand the wall: memory knows who your human is, not where they were (The wall).
+2. Write the note to one screen, with a MODE line (discuss, decide, build, debug, research) and NEXT (The note).
+3. Follow the recipe: a `/handoff` command plus a SessionStart hook that loads the note (The recipe).
+4. Avoid the trap: a handoff the loader cannot see does nothing.
+5. Offer choices at each fork (Chapter 3).
+6. Run the Verify block in "Done when", and watch the "no MODE" warning fire once.
+
+</div>
 
 ## The wall
 

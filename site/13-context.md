@@ -8,15 +8,35 @@ slug: "13-context"
 
 # Chapter 13: Context Discipline
 
-**For you, the human, start here.** The context window is the single resource that decides whether your AI feels sharp or feels stupid. It's always filling, and most "the AI got worse" moments are really "the context got polluted." The good news: managing it is a learnable discipline, four commands and one mindset, and once your AI does it well, those random dumb stretches mostly disappear.
+**For you, the human, start here.** An AI that stays sharp through long sessions. Most "it got worse" moments are a cluttered memory window, and four commands keep it clean.
+
+**Your part:** Nothing to install. If your AI starts acting confused, ask it to check its context or start fresh with <code>/clear</code>.
+
+<dl class="words">
+<dt>context window</dt><dd>everything the AI can see at once in a session; it fills up as you work</dd>
+<dt>/compact</dt><dd>shrinks the session down to a summary</dd>
+<dt>/clear</dt><dd>starts a fresh, empty session</dd>
+<dt>Esc Esc</dt><dd>rewinds the conversation to an earlier point</dd>
+</dl>
 
 **What it covers (searchable):** context window, `/context`, `/compact`, `/clear`, `Esc Esc` rewind, MCP context bloat, quality-over-quantity.
-
-**How to hand it off:** point your AI here so it manages its own context instead of drowning in it. The section below is written to your AI: keep context small on purpose, use `/context` to see where the tokens went, `/compact` (steered) at ~60%, `/clear` between unrelated tasks, and `Esc Esc` to rewind past a derail instead of fighting it forward.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Keep context small on purpose. Load only what the task needs (13.1).
+2. Run `/context` when things feel heavy, to see where the tokens went (13.2).
+3. Run `/compact` near 60% full, and tell it what to keep (13.3).
+4. Run `/clear` between unrelated tasks (13.4).
+5. Press `Esc Esc` to rewind past a derail instead of pushing forward (13.5).
+6. This is a habit, not a file, so there is no command to check. Then go to [Chapter 14](14-telos.html).
+
+</div>
 
 ## 13.1 Keep context small, on purpose
 

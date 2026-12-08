@@ -8,15 +8,33 @@ slug: "32-multi-agent-patterns"
 
 # Chapter 32: Multi-Agent Patterns From the People Who Built It
 
-**For you, the human, start here.** This is the advanced section: the exact subagent patterns Kat and Boris Cherny described using *inside Anthropic* to build Claude Code itself, written up as recipes your AI can run. Not theory, the working playbook from the people who shipped it. The thread through all five: a subagent's power isn't a costume ("frontend dev," "PM"), it's the *uncorrelated context*, a second mind that isn't anchored to the first reaches better answers. The beginner question is "how do I use subagents"; the pro question is "what's the *pattern*."
+**For you, the human, start here.** The subagent patterns the people who built Claude Code use themselves, written up as recipes. The power is a second mind that is not anchored to the first, not a costume like "frontend dev".
+
+**Your part:** Nothing to install. When your AI picks a pattern, it should tell you why a simpler one was not enough.
+
+<dl class="words">
+<dt>uncorrelated context</dt><dd>an agent that has not seen the first agent's reasoning, so it judges fresh</dd>
+<dt>generator and critic</dt><dd>one agent makes, another critiques, and they loop</dd>
+</dl>
 
 **What it covers (searchable):** multi-agent patterns, uncorrelated context, multi-subagent code review with false-positive dedup, MapReduce migrations, generator-critic loop, opponent-processor / two-adversary, when not to fork.
-
-**How to hand it off:** point your AI here so it reaches for the right pattern by the *shape* of the problem. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Use subagents for uncorrelated context, not role-play (32.1).
+2. Recipe: multi-subagent code review that removes false positives (32.2).
+3. Recipe: MapReduce migrations, ten subagents at a time (32.3).
+4. Recipe: the generator and critic loop (32.4).
+5. Recipe: the opponent-processor, two adversaries (32.5).
+6. Know when not to fork (32.6). Then go to [Chapter 33](33-compounding-advanced.html).
+
+</div>
 
 A subagent is a separate Claude with **its own context window**, optionally **its own model**, working in parallel and reporting back. Here are the five patterns that matter.
 

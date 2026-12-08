@@ -6,15 +6,32 @@ summary: "Law 3 in practice: after two failed fixes, reproduce and trace before 
 
 # When "Fix This" Isn't Working: Measure, Then Get Fresh Eyes
 
-**For you, the human, start here.** "Paste the error and say fix this" (Chapter 0, Step 7) is the right first move, and it usually works. When it doesn't, the AI tries another fix, then another, each one a slightly different guess, and an afternoon goes by. Your AI's constitution already says to stop spinning (Law 3). This module gives it what to do *instead*: **two strikes, then measure. Three, then a second opinion.** The killer demo: on the next stuck problem, your AI says "fix 2 of 2 failed, switching from guessing to measuring" and hands you one command that shows the bug.
+**For you, the human, start here.** An AI that stops guessing when a fix is not working. Two failed fixes: it reproduces and measures the problem. Three: it gets a second opinion from a fresh agent that has not seen its theories.
+
+**Your part:** Say "add the stop rule". When your AI is stuck, it should count its failed fixes out loud.
+
+<dl class="words">
+<dt>reproduce</dt><dd>make the bug happen on demand with one command</dd>
+<dt>second opinion</dt><dd>a fresh agent, or a different model, that looks without the first agent's assumptions</dd>
+</dl>
 
 **What it covers (searchable):** stop rule, Law 3, stop spinning, failed fixes, fix loop, count out loud, reproduce the bug, one-command reproduction, trace the signal, probes, first bad boundary, second opinion, fresh context, different model, second-opinion subagent.
-
-**How to hand it off:** point your AI at this page and say *"add the stop rule."* The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. After two failed fixes, stop and reproduce the bug with one command, then trace it to the first bad boundary.
+2. After three, get a second opinion with fresh context, or a different model.
+3. Make the count impossible to miss: say it out loud each time.
+4. Write the stop rule into `CLAUDE.md` (Law 3) and create a `second-opinion` agent.
+5. Run the Verify block in "Done when".
+
+</div>
 
 ## The wall
 

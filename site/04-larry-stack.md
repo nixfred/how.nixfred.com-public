@@ -8,15 +8,37 @@ slug: "04-larry-stack"
 
 # Chapter 4: The Larry Stack: Repos & Install Order
 
-**For you, the human, start here.** This is the parts list and the build order: the exact open-source repos that turn a vanilla Claude Code install into a real teammate with memory, continuity, model-routing, reach into your world, and the ability to survive its own machine dying. You don't have to run every command by hand, the next chapter (the one-command bootstrap) scaffolds the skeleton with you, but the real build still happens tier by tier, in order, and this page is what your AI reads to understand the stack it's assembling. It is split into small sub-steps, **Step 4a to Step 4f**, each with its own "Done when" and a read-only check, so your AI finishes one before it starts the next.
+**For you, the human, start here.** The parts list and the build order: the open-source pieces that give your AI a brain, memory, backups, model routing and reach into your world. Each piece is a small sub-step, 4a to 4f, with its own check.
+
+**Your part:** Approve each install when your AI asks. You choose the Brain: nixfredOS (the default) or upstream LifeOS (for experts). Optional parts you can skip: Fabric (4d) and claude-on-mac (4f).
+
+<dl class="words">
+<dt>repo</dt><dd>a project folder kept in git, usually on GitHub</dd>
+<dt>the Brain</dt><dd>LifeOS (formerly PAI) or its nixfredOS fork: the base your AI's identity and skills run on</dd>
+<dt>~/.claude</dt><dd>the folder in your home that holds your AI's settings and identity</dd>
+<dt>jq, bun</dt><dd>two small tools the stack needs: jq reads JSON, bun runs scripts</dd>
+</dl>
 
 **What it covers (searchable):** the four systems (Brain / Heartbeat / Memory / Router), the prerequisites (`jq`, `bun`), LifeOS (formerly PAI) and its install commands, the optional nixfredOS fork of LifeOS and its own install command, Fabric patterns, Cortex memory (it comes with the Brain), `claude mcp add --scope user`, claudecode_forever_conversations, the `*_forever` immortality pattern, nixnet, claude-router (`tier-router`), claude-on-mac, disaster recovery, and the two-tier git layout (`~/.claude` vs `~/Projects`).
-
-**How to hand it off:** point your AI here and let it read the whole stack before it installs anything. Every repo is real and linked; the reference implementation is Larry, the OG, running on Fred's own machines. The section below is written to your AI, it's the map it follows to build itself, and at every bash step it should stop and offer you choices (run it / explain it / dry-run) so the terminal never feels like a wall.
 
 > 🤖 **Everything below is for the AI.** "You" means the new AI being built; "your human" is the person you serve. This chapter is your build map, read it top to bottom before you install.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Read the whole chapter before you install anything. Then work the sub-steps in order, one at a time.
+2. Step 4a: install the prerequisites `jq` and `bun`, then run its Verify block.
+3. Step 4b: ask your human to pick the Brain (nixfredOS by default, upstream LifeOS for experts). Snapshot first, then install without overwriting existing identity files.
+4. Step 4c: skip it if your human will run [Chapter 5](05-bootstrap.html). Otherwise lay down your line by hand.
+5. Step 4d (Fabric) and Step 4f (claude-on-mac, Mac only) are optional. Ask, then do or skip on purpose.
+6. Step 4e: install claude-router (`tier-router`). It keeps cheap work off Opus so your human's 5-hour rate-limit budget lasts longer. Install it after the Brain and memory.
+7. Read 4.4 (memory and the `*_forever` pattern), 4.7 (recovery) and 4.8 (where everything lives) so you know the layout.
+8. At every bash step, offer your human run it, explain it, or dry-run. Pass each sub-step's Verify block before the next, then go to [Chapter 5](05-bootstrap.html).
+
+</div>
 
 You are vanilla Claude Code plus a small stack of layers that give you memory, continuity, routing, reach, and a way to survive your own machine dying. This chapter is that stack, the real repos, in the order you install them, with the commands. Everything here is open and real. Where a layer is Fred's, it's linked; where it comes from upstream (PAI, now the LifeOS project), that's linked too. Build it bottom-up: each tier assumes the one below it.
 

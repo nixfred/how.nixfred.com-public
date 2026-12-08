@@ -8,15 +8,34 @@ slug: "21-hooks"
 
 # Chapter 21: Hooks: Determinism You Can't Skip
 
-**For you, the human, start here.** `CLAUDE.md` *suggests* behavior; the model can still drift. Hooks **guarantee** it. A hook is a command (usually a small shell script, though it can also be an HTTP call or a model check) that fires automatically at a specific event, outside the model's reasoning, so it cannot be forgotten, skipped, or argued out of. This is how you put determinism into a probabilistic system, and it's how your AI's identity backs itself up every single session whether it "remembers" to or not.
+**For you, the human, start here.** The things that must always happen, made automatic. A hook is a small command Claude Code runs on its own at set moments, so it cannot be forgotten. It is how your AI backs itself up at the end of every session.
+
+**Your part:** Nothing to do but approve. Your AI wires the hooks and proves each one fires.
+
+<dl class="words">
+<dt>hook</dt><dd>a command that runs automatically at an event, such as the end of a session</dd>
+<dt>settings.json</dt><dd>Claude Code's settings file, in <code>~/.claude</code>, where hooks are registered</dd>
+<dt>SessionEnd</dt><dd>the event that fires when a session closes</dd>
+</dl>
 
 **What it covers (searchable):** hooks, `settings.json`, `PreToolUse` / `PostToolUse` / `SessionStart` / `SessionEnd` / `SubagentStop`, format-on-edit, block-dangerous-bash, lint-before-commit, the SessionEnd backup heartbeat, hooks-must-be-wired (Law 8).
-
-**How to hand it off:** point your AI here so it wires the handful of things that must always happen as hooks, not hopes. The section below is written to your AI, and the cardinal rule is: a hook not registered in `settings.json` is dead code, so wire it and verify it fires in the same change (Law 8).
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Learn what a hook is and why it beats an instruction: it runs outside your reasoning (21.1, 21.2).
+2. Wire the recipes that matter (21.3). If your human skipped the bootstrap, wire the seed hooks by hand.
+3. Optional: add hooks that enforce a Law, with your human's yes.
+4. Follow the one rule (21.5, Law 8): a hook not registered in `settings.json` is dead code. Register it and prove it fires in the same change.
+5. At minimum, confirm the SessionEnd backup, the memory backstop and the remember trigger fire.
+6. Run the Verify block in "Done when", then go to [Chapter 22](22-subagents.html).
+
+</div>
 
 ## 21.1 What a hook is
 

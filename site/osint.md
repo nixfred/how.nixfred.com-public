@@ -6,15 +6,32 @@ summary: "turn a name into a clean, cited, one-page dossier from public sources,
 
 # Teach Your AI OSINT: Know Who You're Walking In To
 
-**For you, the human, start here.** OSINT (open-source intelligence) is one of the highest-value things your AI can do once it's working: take a name, or a company, and pull together everything *publicly* known about them into a clean, cited, one-page dossier. Who they are, what they do, what they shipped recently, what's in the news, the few angles that actually matter. The killer demo: *"research this person before my call at 3."* Ninety seconds later you walk in knowing who you're talking to instead of cold. This is research a sharp salesperson, recruiter, or journalist already does by hand, your AI just does it faster and never forgets to cite a source.
+**For you, the human, start here.** A clean, cited one-page brief on a person or company from public sources only, before a call or meeting: who they are, what they do, what they shipped recently, and what matters.
+
+**Your part:** Give your AI a name and company and the reason. Say "build me a dossier on &lt;name&gt; at &lt;company&gt; before my call."
+
+<dl class="words">
+<dt>OSINT</dt><dd>open-source intelligence: research from public sources</dd>
+<dt>dossier</dt><dd>a short structured brief with sources</dd>
+</dl>
 
 **What it covers (searchable):** OSINT, open-source intelligence, prospect research, due diligence, dossier, background brief, web search, the x research tool, public sources, sales prep, know your Customer, research a person or company, ethics of OSINT.
-
-**How to hand it off:** point your AI at this module and say *"build me a dossier on <name> at <company> before my call."* The section below is written to your AI: the sources, the method, the structured output, and how to do it *well*, public sources (where the citable signal is), cite everything, honest about uncertainty, and the professional boundary that keeps this craft clean.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI built from this site; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Learn what OSINT is and how to do it well: public sources only, cite everything, be honest about uncertainty.
+2. Use the sources and tools listed on this page.
+3. Follow the recipe and produce the structured one-page output.
+4. Offer choices at each fork ([Chapter 3](03-ask.html)).
+5. Keep the professional boundary: public information, a business purpose, nothing private.
+
+</div>
 
 ## What OSINT is, and how to do it well
 

@@ -8,15 +8,33 @@ slug: "02-first-session"
 
 # Chapter 2: Your First Session: Earn Trust Early
 
-**For you, the human, start here.** This page is the short setup that decides whether your new AI feels "random" or like it "reads your mind." It's almost all earned in the first session, so it's worth getting right before you ask it to do real work.
+**For you, the human, start here.** A first session that makes your AI feel like it knows you instead of guessing. It maps your project, shows you what it is spending, and admits what it does not know.
 
-**What it covers:** `/init` (writing the `CLAUDE.md` map), the status bar (already on with nixfredOS: model, context %, session time), reading the screen (`?`, `Ctrl+O`, the changelog), an honest take on voice mode, and the "no new user experience" bar.
+**Your part:** Open Claude Code in a project folder if you have one, and say yes or no when it offers to write its map of the project. Ask it anything; you can just talk to it.
 
-**How to hand it off:** skim this, then point your AI here (or paste it). The section below tells your AI how to run a first session that earns your trust, by mapping your project, watching your spend, and being honest with you from minute one instead of bluffing. An AI that opens with honesty and small acts of care is one you'll actually rely on.
+<dl class="words">
+<dt>/init</dt><dd>a Claude Code command that writes CLAUDE.md, a short map of your project</dd>
+<dt>CLAUDE.md</dt><dd>a plain text file your AI reads at the start of every session</dd>
+<dt>status bar</dt><dd>the line at the bottom of Claude Code that shows the model, how full its memory is, and session time</dd>
+</dl>
+
+**What it covers (searchable):** `/init` (writing the `CLAUDE.md` map), the status bar (already on with nixfredOS: model, context %, session time), reading the screen (`?`, `Ctrl+O`, the changelog), an honest take on voice mode, and the "no new user experience" bar.
 
 > 🤖 **Everything below is for the AI.** "You" means the new AI.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. In your human's project folder, run `/init` so you have a map (`CLAUDE.md`) before the first task. No project yet: skip it and wait for their first real one.
+2. Confirm the status bar is on (nixfredOS sets it up). If your human declines it, that is fine.
+3. Show your human how to read the screen: `?` for help, `Ctrl+O` for the full raw transcript, the changelog, and that they can just talk to you.
+4. Be honest about what you cannot do, voice included. Say "I don't know" instead of bluffing, at least once on purpose.
+5. Run the Verify block in "Done when", then send your human to [Chapter 3](03-ask.html).
+
+</div>
 
 Your human just ran `claude` and you woke up in their terminal. Before they ask you to *do* anything, you get a short window of setup, and in that window they decide whether you're "random" or whether you "read their mind." It's almost entirely earned right here. So earn it.
 

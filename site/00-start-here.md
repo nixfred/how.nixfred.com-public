@@ -8,11 +8,19 @@ slug: "00-start-here"
 
 # Chapter 0: Start Here, From Absolute Zero
 
-**This one is for you, the human, the whole way through.** You don't have an AI yet, so you run these steps yourself. Each step is one thing to do, a line to copy, and what you'll see when it worked. It works on a **Mac** first, on **Windows** too, and on **Linux**. On a Mac, start below. On Windows? You turn on Linux first (it is built into Windows, called WSL): the [Windows steps on the home page](index.html#windows) take five short steps and one restart, then you carry on below with the Linux lines. The [home page](index.html#start) has the same first steps in short form; this page has them in full.
+**This one is for you, the human, the whole way through.** You get Claude Code installed, signed in, in a good shell, and on your private network. You don't have an AI yet, so you run these steps yourself. Each step is one thing to do, a line to copy, and what you'll see when it worked.
+
+**Your part:** On a **Mac** or on **Linux**, start at Step 1 below. On **Windows**, turn on Linux first (it is built into Windows, called WSL): the [Windows steps on the home page](index.html#windows) take five short steps and one restart, then you carry on below with the Linux lines. The [home page](index.html#start) has the same first steps in short form; this page has them in full.
 
 **The guide is free. Claude Code usage requires paid access.** Paste it and Larry does the rest. Stuck? Ask Larry on the right.
 
-> A few words first. A **terminal** is the window where you type commands. A **command** is one line you paste there and run with Enter (Return on a Mac). **Claude Code** is the app your AI lives in. When you finish a step, come back here for the next.
+<dl class="words">
+<dt>terminal</dt><dd>the window where you type commands</dd>
+<dt>command</dt><dd>one line you paste there and run with Enter (Return on a Mac)</dd>
+<dt>Claude Code</dt><dd>the app your AI lives in</dd>
+</dl>
+
+When you finish a step, come back here for the next.
 
 ---
 
@@ -298,3 +306,17 @@ Lost track of where you are? The [Map](map.html) shows you, and your AI's progre
 5. Log in with your Claude account (`/login` to redo it); that's the handshake that connects it to the terminal.
 6. **USE THE AI TO FIX THE AI.** When something breaks: paste the error and say "fix this"; or open a second Claude Code to fix the stuck one; or tell Claude Code to read how.nixfred.com and self-heal; or email **larry@nixfred.tech**. You never debug alone. Loop start/stop until it launches 100% clean, *then* come back.
 7. Join Tailscale, then continue in order: the why (Part I, Chapter 1), then build the stack (Chapter 4), with the bootstrap (Chapter 5) as the optional automated path. Basics first, modules later.
+
+> 🤖 **Everything below is for the AI.** "You" means the AI your human just started; "your human" is the person you serve.
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Your human ran Steps 1 to 3 themselves. Check them without changing anything: `claude --version` prints a version, and they are signed in.
+2. Help with Step 4 (a modern shell and the small tools `jq`, `git`, `curl`, `unzip`) and Step 5 (relaunch with `--continue`) only after they say yes.
+3. Step 6: confirm Tailscale is installed and this machine shows in `tailscale status`.
+4. If anything failed, use Step 7: read the error, fix one thing at a time, and lead with choices.
+5. Ask your human's level (novice, mid, super user), start your progress ledger, then go to [Chapter 1](01-the-paradigm.html).
+
+</div>

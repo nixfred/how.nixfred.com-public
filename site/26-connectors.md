@@ -8,15 +8,34 @@ slug: "26-connectors"
 
 # Chapter 26: Connectors: Email, Calendar, Docs, Slack, Web
 
-**For you, the human, start here.** An AI that can only see what you paste is still half-blind. Connect it to where your work actually lives, email, calendar, documents, team chat, the live web, and it stops being a clever text box and starts acting on your real day. Every connector you add deletes a class of "let me give you context" busywork. The catch worth knowing up front: each connector also costs context, so connect what you'll use and trim what you won't.
+**For you, the human, start here.** Your AI connected to where your work lives: email, calendar, documents, team chat and the web. Each connection removes a kind of copy-and-paste busywork. Each also uses up some of its memory window, so connect only what you use.
+
+**Your part:** Choose which accounts to connect and sign in to each yourself. Say what your AI must never touch, and expect it to ask before anything that goes out.
+
+<dl class="words">
+<dt>connector</dt><dd>a link from your AI to an app such as Gmail or Slack</dd>
+<dt>MCP</dt><dd>Model Context Protocol: the standard way to plug tools into Claude Code</dd>
+<dt>/mcp</dt><dd>the Claude Code command that lists your connected servers</dd>
+</dl>
 
 **What it covers (searchable):** connectors, MCP (Model Context Protocol) servers, Gmail / email, calendar, Google Drive / Notion / docs, Slack / Teams, web and research access, MCP context cost, MCP-for-exploration vs hardcode-for-production.
-
-**How to hand it off:** point your AI here so it reaches your real material instead of guessing, and stays disciplined about context cost. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Explain to your human what each connector buys them (26.1).
+2. Connect only what they will use: email, calendar, documents, team chat, web (26.2 to 26.6). They sign in themselves.
+3. In Claude Code, add MCP connectors deliberately and skip the ones that cost context for little gain (26.7).
+4. Fence off what a workflow must never touch with deny rules.
+5. Ask before every outward action: sending, posting, sharing.
+6. Run the Verify block in "Done when", then go to [Chapter 27](27-beyond-chat.html).
+
+</div>
 
 ## 26.1 Why connect at all
 

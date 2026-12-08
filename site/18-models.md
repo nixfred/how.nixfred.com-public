@@ -8,15 +8,34 @@ slug: "18-models"
 
 # Chapter 18: Models, Thinking & Cost
 
-**For you, the human, start here.** Using one model for everything leaves either capability or money on the table. The skill is knowing when to spend Opus, when Haiku will do, when to turn on extended thinking, and how to watch the meter, that's the difference between a setup that's powerful *and* affordable and one that's only one of the two. Your AI can make most of these calls for you (and a router can automate them), but you should understand the dials.
+**For you, the human, start here.** The right model for each job, and the cost always in view. Your AI can make most of these calls, and the router can automate them, but you should know the dials.
+
+**Your part:** Glance at the status line now and then to see the model and usage. Type <code>/usage</code> any time to see what you have used.
+
+<dl class="words">
+<dt>Opus, Sonnet, Haiku</dt><dd>Claude models, from most capable to fastest and lightest</dd>
+<dt>extended thinking</dt><dd>the model reasons longer before it answers</dd>
+<dt>rate limit</dt><dd>how much you can use in a time window on your plan</dd>
+</dl>
 
 **What it covers (searchable):** `/model` (Fable / Opus / Sonnet / Haiku), per-command models, frontier-model North Star, extended thinking, `Alt+T`, `/effort`, `ultrathink`, `/usage` (`/cost`), statusline, harness-for-Haiku trade, the Router (claude-router / CR, the `tier-router` mod), `/cr`, `/cr pin`, `/cr dry`, kept off Opus, the 5-hour rate-limit budget, every routing decision on the status line.
-
-**How to hand it off:** point your AI here so it matches the model to the task instead of burning Opus on mechanical work, and keeps cost visible. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Match the model to the task with `/model` (18.1): `/model haiku` is the cheapest, for fast exploration and mechanical sweeps. Keep the premium model for work that needs it (18.2).
+2. Use extended thinking (or `ultrathink`) when a problem needs deeper reasoning (18.3).
+3. Keep cost visible: `/usage` and the status line (18.4).
+4. Know the trade: a strong harness lets a smaller model do more (18.5).
+5. If your human installed the router (Chapter 4, Step 4e), let it pick models and show its decisions (18.6).
+6. Run the Verify block in "Done when", then go to [Chapter 19](19-permissions.html).
+
+</div>
 
 ## 18.1 Match the model to the task, `/model`
 

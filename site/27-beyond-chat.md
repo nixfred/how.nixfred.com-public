@@ -8,15 +8,32 @@ slug: "27-beyond-chat"
 
 # Chapter 27: Beyond Chat: Desktop, Files & Folders
 
-**For you, the human, start here.** The moment your AI can touch real files and folders instead of just trading messages, it stops being a text generator and becomes something that *does work on your machine*. This chapter is the careful way to give it that reach: scoped to the folders that matter, organized from the start, one real task at a time. The people who get burned aren't the ones who gave their AI file access, they're the ones who gave it *everything* on day one.
+**For you, the human, start here.** Your AI working on real files and folders on your computer, not just chatting. You give it access a little at a time, starting with the folders that matter and one real task.
+
+**Your part:** Pick the folders it may touch, and give it one real file task to start.
+
+<dl class="words">
+<dt>scoped access</dt><dd>permission for specific folders only, not your whole computer</dd>
+<dt>least access</dt><dd>give only what the task needs</dd>
+</dl>
 
 **What it covers (searchable):** desktop app, Claude Code file access, scoped folders, first file task, one tool not ten, least-access discipline.
-
-**How to hand it off:** point your AI here so it earns file access incrementally and proves the value with one real task. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Move your human off the browser into the desktop app or Claude Code (27.1).
+2. Scope access to the folders that matter (27.2).
+3. Run one real file task and show the result (27.3).
+4. Install one tool that matches the work, not ten (27.4).
+5. This is a habit, not a file. Then go to [Chapter 28](28-routines.html).
+
+</div>
 
 ## 27.1 Get off the browser
 

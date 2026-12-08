@@ -8,15 +8,33 @@ slug: "28-routines"
 
 # Chapter 28: Routines: The Laptop-Off Teammate
 
-**For you, the human, start here.** Everything so far has your AI waiting for you to press Enter. Routines flip that: an AI that notices when something breaks and does something about it, running on managed infrastructure, on a schedule or a trigger, whether your laptop is open or not. This is the leap from *tool* to *teammate*, less "I should ask it to check the deploy," more "it already checked the deploy and pinged me only because it found a problem." The advanced design patterns are Chapter 34.
+**For you, the human, start here.** Your AI working while your laptop is closed. A routine runs on a schedule or a trigger in the cloud, checks things for you, and pings you only when something needs you.
+
+**Your part:** Pick one low-stakes thing for your AI to check on a schedule. Approve the routine, then let it run once with your laptop closed.
+
+<dl class="words">
+<dt>routine</dt><dd>a task your AI runs on its own on a schedule or trigger</dd>
+<dt>/schedule</dt><dd>the Claude Code command that sets one up</dd>
+<dt>trigger</dt><dd>an event that starts a routine, such as a new email</dd>
+</dl>
 
 **What it covers (searchable):** routines, proactive agents, managed infrastructure, laptop-off, tool vs teammate, three pains (where/when/in-or-out-of-loop), three pillars, `/schedule`, triggers, steerable sessions.
-
-**How to hand it off:** point your AI here so it can stand up its first low-stakes routine and climb the trust ladder. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Explain the shift from tool to teammate (28.1) and the three pains routines remove (28.2).
+2. Know that routines run on managed infrastructure, so the laptop can be off (28.3), and learn the three pillars (28.4).
+3. Set up one low-stakes routine with `/schedule`, with your human's yes (28.5).
+4. Confirm it ran once while the laptop was closed. Check it with `/schedule`, not a shell command.
+5. Then go to [Chapter 29](29-routine-design.html).
+
+</div>
 
 ## 28.1 Tool → teammate
 

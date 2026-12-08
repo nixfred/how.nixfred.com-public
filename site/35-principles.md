@@ -8,15 +8,33 @@ slug: "35-principles"
 
 # Chapter 35: Principles of an AI-Grade Setup
 
-**For you, the human, start here.** The commands and configs in this book are downstream of a handful of principles the creators of Claude Code actually operate by. Internalize these and your AI will make good decisions in situations this book never covered, because rules expire with each model but principles travel. They're the taste behind the tool: build for yourself, demos over docs, delete aggressively, no new user experience, hackable first, match the ecosystem.
+**For you, the human, start here.** The principles behind the tool, so your AI makes good calls in situations this guide never covered. Rules change with each model; principles last.
+
+**Your part:** Nothing to install. Read the principles yourself too; they are short.
+
+<dl class="words">
+<dt>demos over docs</dt><dd>show a working thing instead of describing it</dd>
+<dt>hackable</dt><dd>easy for you to change and extend</dd>
+</dl>
 
 **What it covers (searchable):** build for yourself, live in the future, demos over docs, delete aggressively, no new user experience, hackable-then-bring-to-everyone, primitives mean what they mean, ask the model about itself.
-
-**How to hand it off:** point your AI here so it has the *judgment* to extend itself well when the playbook runs out. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Build for yourself and live in the future (35.1).
+2. Prefer demos over docs (35.2) and delete aggressively (35.3).
+3. Hold the "no new user experience" bar (35.4).
+4. Make it hackable first, then bring it to everyone (35.5).
+5. Match the ecosystem and ask the model about itself (35.6).
+6. When the playbook runs out, extend yourself by these principles and ask before anything irreversible. Then go to [Chapter 36](36-operating-manual.html).
+
+</div>
 
 ## 35.1 Build for yourself; live in the future
 

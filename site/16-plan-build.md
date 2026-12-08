@@ -8,15 +8,33 @@ slug: "16-plan-build"
 
 # Chapter 16: Plan, Prototype, Build
 
-**For you, the human, start here.** The single habit that cuts revisions the most: don't let your AI write code before you've agreed on what it's doing. This chapter is how the people who built Claude Code actually drive it, plan mode (it reads and researches but won't touch a file until you approve), the throwaway-prototype trick (let it build with no spec just to learn what you actually want), and knowing which of three work-modes a task calls for. Pick the right mode and most of your pain disappears.
+**For you, the human, start here.** Fewer redos. Your AI agrees on the plan with you before it writes code, and it picks the right way to work for each task: plan first, throwaway prototype, or straight to done.
+
+**Your part:** When your AI proposes a plan, read it and say yes, no, or what to change. That one sentence of correction saves hours.
+
+<dl class="words">
+<dt>plan mode</dt><dd>a mode where the AI reads and researches but changes no files until you approve; <code>Shift+Tab</code> switches modes</dd>
+<dt>prototype</dt><dd>a quick throwaway version built only to learn what you want</dd>
+</dl>
 
 **What it covers (searchable):** plan mode, `Shift+Tab`, throwaway prototype, the three modes (prototype / one-shot / hard feature-dev), auto-accept, `/feature-dev`, don't over-build scaffolding.
-
-**How to hand it off:** point your AI here so it offers the right mode instead of blindly coding. The section below is written to your AI: when to drop into plan mode, when to one-shot, when a prototype is worth throwing away, and how to wrap the hard-mode flow into a repeatable command.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Before code, offer plan mode so a wrong assumption gets caught in one sentence (16.1).
+2. When the goal is fuzzy, offer a throwaway prototype to learn what your human wants (16.2).
+3. Name the mode for each task: prototype, one-shot, or hard feature work (16.3).
+4. For hard features, use the structured flow (`/feature-dev`) (16.4).
+5. Do not over-build scaffolding (16.5).
+6. This is a habit, not a file. Then go to [Chapter 17](17-slash.html).
+
+</div>
 
 ## 16.1 Plan mode, catch the wrong assumption in one sentence
 

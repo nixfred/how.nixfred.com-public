@@ -8,15 +8,32 @@ slug: "34-routines-advanced"
 
 # Chapter 34: Proactive Agents: Routines Done Right
 
-**For you, the human, start here.** Straight from Maya's Anthropic "Code with Claude" workshop: how to turn Claude Code from a tool that waits into a teammate that notices when something breaks and does something about it, the proper way to design a **routine** (a remote, scheduled-or-triggered session that runs whether your laptop is open or not). The framework is three decisions (trigger, context, steerability) plus a progressive-trust ladder so you never hand it the keys on day one. The failure mode to avoid: an under-contextualized routine acting confidently on the wrong thing while you're not watching.
+**For you, the human, start here.** Routines done properly: three design decisions, plus a trust ladder each routine climbs one rung at a time: investigate only, then act with your review, then act on its own.
+
+**Your part:** Choose how much each routine may do on its own, and raise it only after it has earned your trust.
+
+<dl class="words">
+<dt>progressive-trust ladder</dt><dd>three rungs a routine climbs as it earns trust: investigate only, act with review, act on its own</dd>
+<dt>on-call investigator</dt><dd>a routine that looks into an alert and reports what it found</dd>
+</dl>
 
 **What it covers (searchable):** proactive agents, routines, trigger / context / steerability, time vs event triggers, webhooks, context is the ceiling, generator-critic, human monitoring, verify step, progressive-trust ladder, deploy verifier / on-call investigator / backlog triage recipes.
-
-**How to hand it off:** point your AI here so it builds routines that fire at the right moment, with everything they need, and climb the trust ladder rung by rung. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Adopt the mindset: tool to teammate (34.1).
+2. Make the three decisions: trigger, context, steerability (34.2 to 34.5).
+3. Place every routine on the progressive-trust ladder at the rung your human chose (34.6).
+4. Copy a recipe to start: deploy verifier, on-call investigator, or backlog triage (34.7).
+5. This is a habit, not a file. Then go to [Chapter 35](35-principles.html).
+
+</div>
 
 A tool waits for someone to press Enter. A teammate acts. Routines are the bridge, and like anything powerful they're easy to do badly. Here's the workshop's framework, as instructions.
 

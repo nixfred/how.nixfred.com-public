@@ -8,15 +8,33 @@ slug: "10-projects"
 
 # Chapter 10: Projects, Roles & Reference Material
 
-**For you, the human, start here.** One giant chat where you do everything is the second-weakest way to use Claude (the weakest is starting from zero every time, Chapter 9). The fix is structure: separate projects, each with a clear role and its own reference material. The payoff is output that stops being generic, because each project carries only what *it* needs and the real examples of *your* work. Bonus: this is exactly how your AI's machine is already laid out on disk, so the idea and the build are the same thing.
+**For you, the human, start here.** Your work split into separate projects, each with one clear job and its own reference material, so answers stop being generic. It is also how your machine is laid out: one folder per project under <code>~/Projects</code>.
+
+**Your part:** Tell your AI what your real projects are, and point it at good examples of your past work for each one.
+
+<dl class="words">
+<dt>project</dt><dd>one piece of work with its own folder and its own git repo</dd>
+<dt>~/Projects</dt><dd>the folder in your home where every project lives</dd>
+<dt>reference material</dt><dd>examples, samples and guidelines your AI reads for that project</dd>
+</dl>
 
 **What it covers (searchable):** separate projects, per-project `CLAUDE.md`, project roles, reference material, writing samples, brand guidelines, the `~/Projects` layout, privacy isolation.
-
-**How to hand it off:** point your AI here so it organizes your work into clean, role-scoped projects instead of one undifferentiated blob. The section below is written to your AI: how to split work, give each project a stated job, load the reference material that matters most (especially examples of good past work), and keep privacy levels from bleeding across repos.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Split your human's work into separate projects instead of one big chat (10.1).
+2. Give each project a stated role in its own `CLAUDE.md` (10.2).
+3. Load the reference material that matters most, especially real examples of good past work (10.3).
+4. Lay each project out as `~/Projects/<name>/`, its own git repo, and keep private material from leaking across repos (10.4).
+5. Run the Verify block in "Done when", then go to [Chapter 11](11-memory-files.html).
+
+</div>
 
 ## 10.1 Split work into projects
 

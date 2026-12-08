@@ -26,11 +26,19 @@ const locs = [...read(`${OUT}/sitemap.xml`).matchAll(/<loc>([^<]+)<\/loc>/g)].ma
 // HTML tool pages (home, map, spawn, ...) have no .md twin: turn the article into light markdown.
 function htmlToMd(html: string): string {
   let a = html.match(/<article class="col">([\s\S]*?)<\/article>/)?.[1] ?? html;
+  // the page shows a hub's deck (and agent note) under its h1; index them in their old place, ahead of it, so chunk
+  // headings and anchors stay what they were before the 2026-12-08 redesign
+  a = a.replace(/(<h1[^>]*>[\s\S]*?<\/h1>)\s*((?:<p class="deck">[\s\S]*?<\/p>\s*)?(?:<p class="agentnote">[\s\S]*?<\/p>\s*)?)/, (m, h, pre) => pre ? `${pre}${h}\n` : m);
   a = a.replace(/<(script|style|button|svg|nav)[\s\S]*?<\/\1>/gi, "")
     .replace(/<footer class="(ethos|fixit)">[\s\S]*?<\/footer>/g, "")
     .replace(/<div class="invite-ribbon">[\s\S]*?<\/div>/g, "")
     .replace(/<div class="mentor">[\s\S]*?<\/div>/g, "")
-    .replace(/<div class="pager">[\s\S]*?<\/div>/g, "");
+    .replace(/<div class="pager">[\s\S]*?<\/div>/g, "")
+    // page chrome from the two-zone layout: the route meter, the reading bar, the zone labels and the hand-off bar carry no guide content
+    .replace(/<div class="route">[\s\S]*?<\/div><\/div>/g, "")
+    .replace(/<div class="readbar"[^>]*><\/div>/g, "")
+    .replace(/<p class="zone-tag">[\s\S]*?<\/p>/g, "")
+    .replace(/<div class="handoff"[^>]*>[\s\S]*?<\/div>/g, "");
   return fragmentToMd(a);
 }
 

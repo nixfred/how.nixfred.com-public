@@ -8,15 +8,31 @@ slug: "20-compounding"
 
 # Chapter 20: Compounding Engineering
 
-**For you, the human, start here.** This is the idea that turns a configured Claude into an *AI*. In normal engineering, every feature makes the next one harder. In compounding engineering you deliberately make each one make the next one *easier*, by feeding every lesson back into the system. Keep this up and you don't have a smarter model, you have one that knows your stack, your conventions, and your scars, because the learnings are *in the files*. This chapter is the on-ramp; the rigorous method is Chapter 33.
+**For you, the human, start here.** An AI that gets better every week instead of repeating mistakes. Every lesson goes back into its files, so each task makes the next one easier.
+
+**Your part:** When you correct your AI, expect it to write the lesson down. If it only apologizes, ask it where it saved the fix.
+
+<dl class="words">
+<dt>compounding engineering</dt><dd>making each piece of work make the next one easier by saving what you learned</dd>
+<dt>lint rule</dt><dd>an automatic check that catches a mistake in code</dd>
+</dl>
 
 **What it covers (searchable):** compounding engineering, capturing lessons, add-to-CLAUDE.md / write-a-test / write-a-lint-rule, ramp-up disappears, power-user-to-everyone, the memory moat.
-
-**How to hand it off:** point your AI here so it builds the habit of making itself smarter after every correction, instead of forgetting it by next week. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. After every correction, change something written: `CLAUDE.md`, a hook, or a skill (20.1).
+2. Pick the right way to lock the lesson in: add to `CLAUDE.md`, write a test, or write a lint rule (20.2).
+3. Expect the payoff: ramp-up time disappears (20.3, 20.4).
+4. Run the Verify block in "Done when", then go to [Chapter 21](21-hooks.html).
+
+</div>
 
 ## 20.1 The core move
 

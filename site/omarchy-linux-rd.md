@@ -6,15 +6,34 @@ summary: "turn an older laptop into a keyboard driven Linux lab for your AI, and
 
 # A Lab Machine: Omarchy Linux for AI Experiments
 
-**For you, the human, start here.** Once your AI does real work on your main computer, you stop wanting to experiment on that computer. A second machine fixes it: an older laptop becomes a lab where new tools, agents and ideas get tried without any risk to the machine that pays the bills. Omarchy is a free, opinionated Linux setup built on Arch and Hyprland that is fast, beautiful and keyboard driven, and it runs well on hardware a few years old. The killer demo: your AI, restored from your forever repo, running on a laptop you almost threw away, with every agent's status drawn live on the desktop.
+**For you, the human, start here.** A second, older laptop turned into a lab where new tools and agents get tried without risking the computer you rely on. Omarchy is a free, opinionated linux setup built on Arch and Hyprland that runs well on hardware a few years old.
+
+**Your part:** Pick the old laptop. Your AI checks the hardware with you before install day; you do the install from a USB stick.
+
+<dl class="words">
+<dt>Omarchy</dt><dd>a free linux setup built on Arch and Hyprland</dd>
+<dt>ISO</dt><dd>the installer image you write to a USB stick</dd>
+<dt>lab machine</dt><dd>a spare computer for experiments</dd>
+</dl>
 
 **What it covers (searchable):** Omarchy, Arch Linux, Hyprland, ISO install, USB installer, Secure Boot, full disk encryption, older laptop hardware, NVIDIA driver generations, Broadcom Wi-Fi, Tailscale, restore your AI from the forever repo, Infomarchy, herdr, lab machine vs main machine.
-
-**How to hand it off:** point your AI at this page and say *"help me check whether this laptop can run Omarchy as my AI lab."* The section below is written to your AI. It is Linux only; the checks you run before install day happen on whatever machine your human has now.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Explain why a lab machine helps (The wall) and what Omarchy is (The tool).
+2. Check the hardware first: NVIDIA driver generation, Broadcom Wi-Fi, Secure Boot. Run these checks on the machine your human has now.
+3. Walk the install recipe with your human (The recipe).
+4. After install: Tailscale, then restore yourself from the forever repo.
+5. Keep the lab rules: experiments stay on the lab machine.
+6. Offer choices at each fork (Chapter 3).
+
+</div>
 
 ## The wall
 

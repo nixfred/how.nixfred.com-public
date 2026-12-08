@@ -8,15 +8,33 @@ slug: "06-tailscale"
 
 # Chapter 6: Tailscale & the Multi-Host Mesh
 
-**For you, the human, start here.** A serious AI teammate is rarely trapped on one machine. Larry lives across a Mac, a couple of Linux boxes, and a phone, and they act like *one* teammate because they share a private mesh network. That mesh is **Tailscale**, and this chapter is why it's foundational, not a nice-to-have. It's also what lets you start a heavy job at your desk and approve steps from your phone.
+**For you, the human, start here.** All your machines, and your phone, on one private network, so your AI can work across them and you can approve steps from your phone. The network is Tailscale.
+
+**Your part:** Install Tailscale on each machine and your phone, and sign in to the same account on each. That is about two commands per machine.
+
+<dl class="words">
+<dt>Tailscale</dt><dd>an app that puts your devices on one private network, wherever they are</dd>
+<dt>MagicDNS</dt><dd>Tailscale's feature that lets you reach a machine by its name instead of a number</dd>
+<dt>ACL</dt><dd>access control list: the Tailscale rules for who can reach what</dd>
+</dl>
 
 **What it covers (searchable):** Tailscale, WireGuard mesh, MagicDNS, `ssh` by hostname, multi-host AI, remote and mobile control, the ACL/tag lockout scar.
-
-**How to hand it off:** two short commands per machine and you're done; point your AI here and it'll explain what the mesh buys you and walk the setup. The section below is written to your AI, why it wants to span hosts, what already depends on the mesh, and the one hard-won rule (pair every Tailscale tag with its SSH ACL in the same change, or you get locked out of a remote box).
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Explain to your human why you span machines (6.1) and what depends on the mesh (6.4).
+2. Install Tailscale and join each machine with your human's approval (6.2). They sign in themselves.
+3. Turn on MagicDNS and reach another machine by name (6.3).
+4. Remember the hard rule (6.5): when you add a Tailscale tag, change its SSH ACL in the same edit, or you lock yourself out.
+5. Run the Verify block in "Done when", then go to [Chapter 7](07-forever-repo.html).
+
+</div>
 
 ## 6.1 Why you're multi-host
 

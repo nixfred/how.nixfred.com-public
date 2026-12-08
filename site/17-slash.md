@@ -8,15 +8,34 @@ slug: "17-slash"
 
 # Chapter 17: Slash Commands & Dual-Use Tooling
 
-**For you, the human, start here.** Slash commands are how your best prompts become muscle memory, one keystroke instead of a copy-paste hunt. They're also where the deepest design idea in Claude Code lives: **everything is dual-use**, every tool is usable by both you and your AI. Understanding that is understanding why an AI can exist on top of Claude Code at all: you both share one surface, so anything you can do, it can do.
+**For you, the human, start here.** Your repeated tasks turned into one-word commands that you and your AI can both run. Anything you can do in Claude Code, your AI can do too, and that is why it works at all.
+
+**Your part:** Name one task you do over and over. Your AI turns it into a slash command you can run with one word.
+
+<dl class="words">
+<dt>slash command</dt><dd>a saved prompt you run by typing <code>/</code> and its name, for example <code>/code-review</code></dd>
+<dt>dual-use</dt><dd>every tool works for both you and your AI</dd>
+<dt>allowed-tools</dt><dd>a line in a command that lists the tools it may use without stopping to ask</dd>
+</dl>
 
 **What it covers (searchable):** built-in commands (`/code-review`, `/security-review`, `/simplify`), your own `/commit` and `/PR`, `.claude/commands`, command templating, bash-in-commands, pre-allowing tools, per-command model tiers, dual-use, bash mode `!`.
-
-**How to hand it off:** point your AI here so it leans on the built-ins, builds templated commands for your repeated flows, and designs everything dual-use. The section below is written to your AI.
 
 > 🤖 **Everything below is for the AI.** "You" means the AI being built; "your human" is the person you serve.
 
 ---
+
+<div class="runbook">
+
+**Your steps on this page:**
+
+1. Use the built-ins worth knowing: `/code-review`, `/security-review`, `/simplify` (17.1).
+2. Build your own commands with the templating system in `.claude/commands` (17.2).
+3. Pre-allow the tools a command needs (`allowed-tools`) so it does not stop to ask (17.3).
+4. Set a model tier per command where it helps (17.4).
+5. Design everything dual-use: anything your human can run, you can run, and the reverse (17.5).
+6. Run the Verify block in "Done when", then go to [Chapter 18](18-models.html).
+
+</div>
 
 ## 17.1 The built-ins worth knowing
 
