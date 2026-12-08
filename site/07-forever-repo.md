@@ -9,7 +9,7 @@ requires: [4]
 
 # Chapter 7: Your Forever Private Repo (and `gup`)
 
-**For you, the human, start here.** A private backup of the files that are your AI, saved to git all day long, plus `gup`, one word that saves and pushes everything. If a disk dies, your AI does not.
+**For you, the human, start here.** A private git repo that backs up the files that are your AI (`~/.claude/` and your dotfiles), committed all day long, plus `gup`, one word that saves and pushes everything. If a disk dies, your AI does not.
 
 **Your part:** Make a GitHub account if you do not have one (or choose to stay local for now), sign in to the `gh` tool when asked, and answer one question on purpose: the repo must be private.
 
@@ -30,7 +30,7 @@ requires: [4]
 
 **Your steps on this page:**
 
-1. Confirm your human has a GitHub account, or record that they chose local-only for now.
+1. This chapter is how you back yourself up: your forever repo, a private git repo of `~/.claude/` that commits as you work. First confirm your human has a GitHub account, or record that they chose local-only for now.
 2. Install `gh` and `gitleaks`, and have your human run `gh auth login` themselves.
 3. Ask "private or public?" Never guess: this repo can hold secrets. Create it private.
 4. Keep the Claude login token (`.credentials.json`) out of history, and run gitleaks before the first push.

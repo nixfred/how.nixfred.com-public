@@ -314,7 +314,7 @@ Lost track of where you are? The [Map](map.html) shows you, and your AI's progre
 **Your steps on this page:**
 
 1. Your human ran Steps 1 to 3 themselves. Check them without changing anything: `claude --version` prints a version, and they are signed in.
-2. Help with Step 4 (a modern shell and the small tools `jq`, `git`, `curl`, `unzip`) and Step 5 (relaunch with `--continue`) only after they say yes.
+2. Help with Step 4 (a modern shell and the small tools `jq`, `git`, `curl`, `unzip`) and Step 5 (relaunch with `--continue`) only after your human says yes.
 3. Step 6: confirm Tailscale is installed and this machine shows in `tailscale status`.
 4. If anything failed, use Step 7: read the error, fix one thing at a time, and lead with choices.
 5. Ask your human's level (novice, mid, super user), start your progress ledger, then go to [Chapter 1](01-the-paradigm.html).

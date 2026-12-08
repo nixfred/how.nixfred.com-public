@@ -27,7 +27,7 @@ summary: "a workspace per project that never closes, with the agent already runn
 **Your steps on this page:**
 
 1. Explain the wall: time lost finding the right folder, window and conversation.
-2. Install herdr for your human's system with their yes (The tool).
+2. Install herdr for your human's system once your human says yes (The tool).
 3. Create one workspace per project or client, with you running in the right folder (The recipe).
 4. Offer choices at each fork (Chapter 3).
 5. Walk the worked example, then send your human back to [how.nixfred.com](index.html).

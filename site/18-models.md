@@ -28,7 +28,7 @@ slug: "18-models"
 
 **Your steps on this page:**
 
-1. Match the model to the task with `/model` (18.1): `/model haiku` is the cheapest, for fast exploration and mechanical sweeps. Keep the premium model for work that needs it (18.2).
+1. Match the model to the task with `/model` (18.1): `/model opus` for architecture, gnarly debugging and hard reasoning; `/model sonnet` for day-to-day building; `/model haiku`, the cheapest, for fast exploration and mechanical sweeps; `/model fable` for the biggest, longest-running jobs. Keep the premium model for work that needs it (18.2).
 2. Use extended thinking (or `ultrathink`) when a problem needs deeper reasoning (18.3).
 3. Keep cost visible: `/usage` and the status line (18.4).
 4. Know the trade: a strong harness lets a smaller model do more (18.5).
